@@ -1,0 +1,21 @@
+# Исключение больших файлов и временных директорий
+artifacts/bitrix-entry-pack/
+artifacts/migration/donor-content/media/images/
+artifacts/migration/donor-content/media/videos/
+artifacts/migration/test_output/
+artifacts/responsive-v2/
+artifacts/responsive/
+.ruff_cache/
+.kilo/
+# Игнорировать специфичные для ОС файлы
+.DS_Store
+Thumbs.db
+
+# Игнорировать временные файлы и логи
+*.log
+*.tmp
+*.bak
+*~
+.#*
+*.swp
+*.swo
