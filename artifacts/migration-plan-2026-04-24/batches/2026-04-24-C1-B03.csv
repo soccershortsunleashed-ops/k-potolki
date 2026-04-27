@@ -1,0 +1,11 @@
+old_url,new_url,target_path,section,priority,template,source_html_exists
+https://k-potolki.ru/katalog,https://k-potolki.intecwork1.ru/katalog,/katalog/index.php,katalog,P2,tpl-portfolio-list-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-bauf-fire-proof,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-bauf-fire-proof,/proizvoditeli/natyazhnye-potolki-bauf-fire-proof/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-descor,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-descor,/proizvoditeli/natyazhnye-potolki-descor/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-msd-classic,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-msd-classic,/proizvoditeli/natyazhnye-potolki-msd-classic/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-msd-evolution,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-msd-evolution,/proizvoditeli/natyazhnye-potolki-msd-evolution/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-msd-premium,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-msd-premium,/proizvoditeli/natyazhnye-potolki-msd-premium/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-pongs,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-pongs,/proizvoditeli/natyazhnye-potolki-pongs/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-tenevye-euro-kraab,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-tenevye-euro-kraab,/proizvoditeli/natyazhnye-potolki-tenevye-euro-kraab/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-teqtum-euro,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-teqtum-euro,/proizvoditeli/natyazhnye-potolki-teqtum-euro/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes
+https://k-potolki.ru/proizvoditeli/natyazhnye-potolki-teqtum-km2,https://k-potolki.intecwork1.ru/proizvoditeli/natyazhnye-potolki-teqtum-km2,/proizvoditeli/natyazhnye-potolki-teqtum-km2/index.php,proizvoditeli,P2,tpl-manufacturer-v1,yes

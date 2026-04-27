@@ -1,0 +1,662 @@
+<script>window.structOptions = {"show_file_info":true};</script>
+<script src="/bitrix/js/main/dd.js?1755516496"></script>
+<script>
+window.structRegisterDD = function(arSrc, arDest)
+{
+	for(var i=0, n=arSrc.length; i<n; i++)
+	{
+		var obEl = document.getElementById(arSrc[i]);
+		obEl.onbxdragstart = Struct_DragStart;
+		obEl.onbxdragstop = Struct_DragStop;
+		obEl.onbxdrag = Struct_Drag;
+		jsDD.registerObject(obEl);
+	}
+	for(i=0, n=arDest.length; i<n; i++)
+	{
+		obEl = document.getElementById(arDest[i]);
+		obEl.onbxdestdraghover = Struct_DragHover;
+		obEl.onbxdestdraghout = Struct_DragOut;
+		obEl.onbxdestdragfinish = Struct_DragFinish;
+		jsDD.registerDest(obEl);
+	}
+};
+
+window.structGetSubDir = function(el, div_id, path, dirsonly)
+{
+	var div = document.getElementById(div_id);
+	if(!div)
+		return;
+	if(div.innerHTML == '')
+	{
+		div.innerHTML = 'Загрузка...';
+		CHttpRequest.Action = function(result)
+		{
+			result = jsUtils.trim(result);
+			div.innerHTML = result;
+			if(result == '')
+			{
+				el.onclick = null;
+				el.className = 'bx-struct-dot';
+				div.style.display = 'none';
+			}
+		};
+		CHttpRequest.Send('/bitrix/admin/public_structure.php?ajax=Y&lang=ru&site=s1&load_path='+path+(dirsonly? '&dirsonly=Y':''));
+	}
+	el.className = (el.className == 'bx-struct-plus'? 'bx-struct-minus':'bx-struct-plus');
+	div.style.display = (div.style.display == 'none'? 'block':'none');
+};
+
+window.structGetSubdirAction = function(id)
+{
+	var el = document.getElementById(id);
+	if(el)
+	{
+		setTimeout(function(){if(window.structMenu)	window.structMenu.PopupHide();}, 50);
+		el.onclick();
+	}
+};
+
+window.structReload = function(path, params)
+{
+	CHttpRequest.Action = function(result)
+	{
+		jsDD.Reset();
+		var container = document.getElementById('structure_content');
+		if(container)
+			container.innerHTML = result;
+
+		CloseWaitWindow();
+		structReloadDirs(path);
+	};
+	setTimeout(ShowWaitWindow, 50);
+	CHttpRequest.Send('/bitrix/admin/public_structure.php?ajax=Y&reload=Y&lang=ru&site=s1&path='+path+(params? '&'+params:''));
+};
+
+window.structReloadDirs = function(path)
+{
+	var container = document.getElementById('bx_struct_dirs_container');
+	if(!container)
+		return;
+	CHttpRequest.Action = function(result)
+	{
+		container.innerHTML = result;
+		CloseWaitWindow();
+	};
+	setTimeout(ShowWaitWindow, 50);
+	CHttpRequest.Send('/bitrix/admin/public_structure.php?ajax=Y&reload=Y&lang=ru&site=s1&dirsonly=Y&path='+path);
+};
+
+window.structNameOver = function(el)
+{
+	el.className += ' bx-struct-name-over';
+};
+
+window.structNameOut = function(el)
+{
+	el.className = el.className.replace(/\s*bx-struct-name-over/ig, "");
+};
+
+window.structPopup = BX.WindowManager.Get();
+
+window.jsPopup_subdialog = new JCPopup({'suffix':'subdialog', 'zIndex':parseInt(window.structPopup.zIndex)+20});
+
+window.structShowSubDialog = function()
+{
+	setTimeout(function(){window.structPopup.bDenyEscKey = true}, 200);
+	jsUtils.addCustomEvent('OnBeforeCloseDialog', function(){setTimeout(function(){window.structPopup.bDenyEscKey = false;}, 50);});
+};
+
+window.structAddFile = function(path, isFolder)
+{
+	structShowSubDialog();
+(new BX.CDialog({'content_url':'/bitrix/admin/public_file_new.php?subdialog=Y&lang=ru&site=s1&templateID=universelite_s1&path='+path+(isFolder==true? '&newFolder=Y':'')+'&siteTemplateId=.default','width':'','height':'','min_width':'450','min_height':'250'})).Show();};
+
+window.structAccessDialog = function(path)
+{
+	structShowSubDialog();
+(new BX.CDialog({'content_url':'/bitrix/admin/public_access_edit.php?subdialog=Y&lang=ru&site=s1&path='+path+'&siteTemplateId=.default','width':'','height':'','min_width':'450','min_height':'250'})).Show();};
+
+window.structEditFolder = function(path)
+{
+	structShowSubDialog();
+(new BX.CDialog({'content_url':'/bitrix/admin/public_folder_edit.php?subdialog=Y&lang=ru&site=s1&path='+path+'&siteTemplateId=.default','width':'','height':'','min_width':'450','min_height':'250'})).Show();};
+
+window.structEditFile = function(path)
+{
+(new BX.CAdminDialog({'content_url':'/bitrix/admin/public_file_edit.php?bxpublic=Y&subdialog=Y&lang=ru&path='+path+'&site=s1&siteTemplateId=.default','width':'780','height':'570'})).Show();};
+
+window.structEditFileHtml = function(path)
+{
+(new BX.CAdminDialog({'content_url':'/bitrix/admin/public_file_edit.php?bxpublic=Y&subdialog=Y&lang=ru&noeditor=Y&path='+path+'&site=s1&siteTemplateId=.default','width':'780','height':'570'})).Show();};
+
+window.structFileProp = function(path)
+{
+	structShowSubDialog();
+(new BX.CDialog({'content_url':'/bitrix/admin/public_file_property.php?subdialog=Y&lang=ru&site=s1&path='+path+'&siteTemplateId=.default','width':'','height':'','min_width':'450','min_height':'250'})).Show();};
+
+window.structDelFile = function(path)
+{
+	structShowSubDialog();
+(new BX.CDialog({'content_url':'/bitrix/admin/public_file_delete.php?subdialog=Y&lang=ru&site=s1&path='+path+'&siteTemplateId=.default','width':'350','height':'150','min_width':'250','min_height':'150'})).Show();};
+
+window.structDelFolder = function(path)
+{
+	if(confirm('Все файлы этого раздела будут удалены без возможности восстановления. Удалить раздел?'))
+		structReload(path, 'action=delfolder&lang=ru&site=s1&sessid=8a8840080c9de809014a4885cf792e02&path='+path);
+};
+
+window.structShowDirMenu = function(el, dirsonly, arPerm)
+{
+	var path = el.getAttribute('__bx_path');
+	var items = [
+		{'ICONCLASS': 'panel-new-file', 'TEXT': 'Добавить страницу', 'ONCLICK': 'structAddFile(\''+path+'\')', 'TITLE': 'Создать новую страницу в данном разделе', 'DISABLED':!arPerm.create_file},
+		{'ICONCLASS': 'panel-new-folder', 'TEXT': 'Добавить подраздел', 'ONCLICK': 'structAddFile(\''+path+'\', true)', 'TITLE': 'Создать новый подраздел в данном разделе', 'DISABLED':!arPerm.create_folder},
+		{'SEPARATOR':true},
+		{'ICONCLASS': 'panel-folder-props', 'TEXT': 'Свойства раздела', 'ONCLICK': 'structEditFolder(\''+path+'\')', 'TITLE': 'Изменить название, ключевые слова и свойства раздела', 'DISABLED':!arPerm.edit_folder},
+		{'ICONCLASS': 'panel-folder-access', 'TEXT': 'Доступ к разделу', 'ONCLICK': 'structAccessDialog(\''+path+'\')', 'TITLE': 'Установить права доступа к разделу', 'DISABLED':!arPerm.edit_perm}
+	];
+	if(unescape(path) != '/')
+	{
+		items[items.length] = {'SEPARATOR':true};
+		items[items.length] = {'ICONCLASS': 'panel-folder-delete', 'TEXT': 'Удалить раздел', 'ONCLICK': 'structDelFolder(\''+path+'\')', 'TITLE': 'Удалить данный раздел', 'DISABLED':!arPerm.del_folder};
+	}
+	items[items.length] = {'SEPARATOR':true};
+	items[items.length] = {'TEXT': 'Панель управления', 'ONCLICK': 'jsUtils.Redirect(arguments, \'/bitrix/admin/fileman_admin.php?lang=ru&site=s1&path='+path+'\')', 'TITLE': 'Перейти в управление структурой в административном разделе'};
+
+	window.structShowMenu(el, items, dirsonly);
+};
+
+window.structShowFileMenu = function(el, arPerm)
+{
+	var path = el.getAttribute('__bx_path');
+	var ext = '';
+	var pos = path.lastIndexOf('.');
+	if(pos > -1)
+		ext = path.substr(pos+1);
+
+	var bText = false;
+	var items = [];
+	if(ext == 'php' || ext == 'htm' || ext == 'html')
+	{
+		items[items.length] = {'ICONCLASS': 'panel-edit-visual', 'TEXT': 'Изменить страницу', 'ONCLICK': 'structEditFile(\''+path+'\')', 'TITLE': 'Редактировать страницу в визуальном редакторе', 'DEFAULT':true, 'DISABLED':!arPerm.edit_file};
+		items[items.length] = {'ICONCLASS': 'panel-edit-text', 'TEXT': 'Изменить страницу как HTML', 'ONCLICK': 'structEditFileHtml(\''+path+'\')', 'TITLE': 'Редактировать страницу в режиме HTML', 'DISABLED':!arPerm.edit_file};
+		bText = true;
+	}
+	if(ext == 'php')
+	{
+		items[items.length] = {'SEPARATOR':true};
+		items[items.length] = {'ICONCLASS': 'panel-file-props', 'TEXT': 'Заголовок и свойства страницы', 'ONCLICK': 'structFileProp(\''+path+'\')', 'TITLE': 'Изменить заголовок, ключевые слова и свойства страницы', 'DISABLED':!arPerm.edit_file};
+		items[items.length] = {'ICONCLASS': 'panel-file-access', 'TEXT': 'Доступ к странице', 'ONCLICK': 'structAccessDialog(\''+path+'\')', 'TITLE': 'Установить права доступа к странице', 'DISABLED':!arPerm.edit_perm};
+	}
+	if(items.length > 0)
+		items[items.length] = {'SEPARATOR':true};
+	items[items.length] = {'ICONCLASS': 'panel-file-delete', 'TEXT': (bText? 'Удалить страницу':'Удалить файл'), 'ONCLICK': 'structDelFile(\''+path+'\')', 'TITLE': 'Удалить данную страницу', 'DISABLED':!arPerm.del_file};
+
+	window.structShowMenu(el, items);
+};
+
+window.structEditFileAction = function(el)
+{
+	var path = el.getAttribute('__bx_path');
+	var pos = path.lastIndexOf('.');
+	if(pos > -1)
+	{
+		var ext = path.substr(pos+1);
+		if(ext == 'php' || ext == 'htm' || ext == 'html')
+			structEditFile(path);
+	}
+};
+
+window.structShowMenu = function(el, items, dirsonly)
+{
+	if(!window.structMenu)
+	{
+		window.structMenu = new PopupMenu('structure_menu');
+		window.structMenu.Create(parseInt(window.structPopup.zIndex)+15);
+	}
+
+	if(window['structHint'+el.id])
+		window['structHint'+el.id].Freeze();
+	window.structPopup.bDenyEscKey = true;
+	jsUtils.addCustomEvent('OnBeforeCloseDialog', window.structMenu.PopupHide, [], window.structMenu);
+
+	//var dY = document.getElementById((dirsonly? 'bx_struct_dirs_content':'bx_popup_content')).scrollTop;
+	var dY = 0; /*(
+		dirsonly
+			? BX('bx_struct_dirs_content')
+			: BX.findParent(window.structPopup.GetContent(), {tag: 'DIV'})  // hack ;-(
+		).scrollTop;*/
+
+	var dPos = {'left':0, 'right':0, 'top':-dY+1, 'bottom':-dY+1};
+
+	window.structMenu.ShowMenu(el, items, false, dPos, function(){
+		setTimeout(function(){window.structPopup.bDenyEscKey = false}, 50);
+		if(window['structHint'+el.id])
+			window['structHint'+el.id].UnFreeze();
+	});
+};
+
+window.structShowSettingsMenu = function(el)
+{
+	if(!window.structSettingsMenu)
+		window.structSettingsMenu = new PopupMenu('structure_menu', parseInt(window.structPopup.zIndex)+10);
+
+	var items = [
+		{'ICONCLASS': (window.structOptions['show_all_files'] == true? 'checked':''),
+			'TEXT': 'Показывать все файлы',
+			'ONCLICK': 'structReload(\'%2Fgotovye-resheniya%2Fnatyazhnoj-potolok-v-detskoj\', \'show_all_files='+(window.structOptions['show_all_files'] == true? 'N':'Y')+'\')',
+			'TITLE': 'Отображать все папки и файлы всех типов'},
+		{'ICONCLASS': (window.structOptions['show_file_info'] == true? 'checked':''),
+			'TEXT': 'Показывать информацию о файле',
+			'ONCLICK': 'structReload(\'%2Fgotovye-resheniya%2Fnatyazhnoj-potolok-v-detskoj\', \'show_file_info='+(window.structOptions['show_file_info'] == true? 'N':'Y')+'\')',
+			'TITLE': 'Показывать всплывающие подсказки с информацией о файле'}
+	];
+
+	window.structSettingsMenu.SetItems(items);
+	window.structSettingsMenu.BuildItems();
+
+	window.structPopup.bDenyEscKey = true;
+	jsUtils.addCustomEvent('OnBeforeCloseDialog', window.structSettingsMenu.PopupHide, [], window.structSettingsMenu);
+
+	window.structSettingsMenu.ShowMenu(el, false, false, false, function(){setTimeout(function(){window.structPopup.bDenyEscKey = false}, 50)});
+};
+
+window.structOpenDirs = function(el)
+{
+	if(document.getElementById('bx_struct_dirs'))
+		return;
+	var strDiv = window.structPopup.Get();
+	var div = jsFloatDiv.Create({
+		'id':'bx_struct_dirs',
+		'className':'bx-popup-form',
+		'zIndex':parseInt(window.structPopup.zIndex)+10,
+		'width':250, 'height':strDiv.offsetHeight
+	});
+
+	BX.showWait(strDiv);
+	BX.ajax.get(
+		'/bitrix/admin/public_structure.php?ajax=Y&reload=Y&lang=ru&site=s1&path=%2Fgotovye-resheniya%2Fnatyazhnoj-potolok-v-detskoj&dirsonly=Y',
+		function(result)
+		{
+			var container = document.getElementById('bx_struct_dirs');
+			if(container)
+			{
+				container.innerHTML =
+					'<div class="bx-popup-title" id="bx_popup_title_dirs"><table cellspacing="0" class="bx-width100">'+
+					'<tr>'+
+					'	<td class="bx-width100 bx-title-text" onmousedown="jsFloatDiv.StartDrag(arguments[0], document.getElementById(\'bx_struct_dirs\'));">'+'Разделы'+'</td>'+
+					'	<td class="bx-width0"><a class="bx-popup-close" href="javascript:void(0)" onclick="structCloseDirs()" title="'+'Закрыть'+'"></a></td>'+
+					'</tr>'+
+					'</table></div>'+
+					'<div class="bx-popup-content" id="bx_struct_dirs_content"><div class="bx-popup-content-container" id="bx_struct_dirs_container">'+result+'</div></div>';
+
+				var pos = jsUtils.GetRealPos(strDiv);
+				var cont = document.getElementById('bx_struct_dirs_content');
+				cont.style.height = pos["bottom"]-pos["top"]-31+'px';
+				cont.style.width = 250-12+'px';
+
+				jsDD.registerContainer(cont);
+
+				div.style.zIndex = parseInt(window.structPopup.zIndex)+2;
+				jsFloatDiv.Show(div, pos["left"]-250-1, pos["top"], 0, true);
+				BX.closeWait(strDiv);
+			}
+		}
+	);
+	window.structUpdateTop = function() {div.style.top = strDiv.style.top;};
+	BX.addCustomEvent(window.structPopup, 'onWindowClose', structCloseDirs);
+	BX.addCustomEvent(window.structPopup, 'onWindowExpand', window.structUpdateTop);
+	BX.addCustomEvent(window.structPopup, 'onWindowNarrow', window.structUpdateTop);
+};
+
+window.structCloseDirs = function()
+{
+	var div = document.getElementById('bx_struct_dirs');
+	if(div)
+	{
+		jsFloatDiv.Close(div);
+		div.parentNode.removeChild(div);
+	}
+	BX.removeCustomEvent(window.structPopup, 'onWindowClose', structCloseDirs);
+
+	if (window.structUpdateTop)
+	{
+		BX.removeCustomEvent(window.structPopup, 'onWindowExpand', window.structUpdateTop);
+		BX.removeCustomEvent(window.structPopup, 'onWindowNarrow', window.structUpdateTop);
+		window.structUpdateTop = null;
+	}
+};
+
+/* DD handlers */
+
+window.Struct_DragStart = function()
+{
+	var div = document.body.appendChild(document.createElement("DIV"));
+	div.style.position = 'absolute';
+	div.style.zIndex = parseInt(window.structPopup.zIndex)+30;
+	div.className = 'bx-struct-drag';
+	this.__dragCopyDiv = div;
+
+	var drag_div = this;
+	if(!drag_div.getAttribute('__bx_path'))
+		drag_div = jsUtils.FindNextSibling(drag_div, "div");
+
+	div.innerHTML = drag_div.innerHTML;
+	drag_div.className = 'bx-struct-name bx-struct-name-drag';
+
+	window.structContainers = [BX.findParent(window.structPopup.GetContent(), {tag: 'DIV'}), document.getElementById('bx_struct_dirs_content')];
+	window.structContainerPos = [];
+	for(var i=0; i<window.structContainers.length; i++)
+		if(window.structContainers[i])
+			window.structContainerPos[i] = jsUtils.GetRealPos(window.structContainers[i]);
+
+	var hint = window['structHint'+drag_div.id];
+	if(hint)
+		hint.Freeze();
+
+	return true;
+};
+
+window.Struct_Drag = function(x, y)
+{
+	var div = this.__dragCopyDiv;
+	div.style.left = x+'px';
+	div.style.top = y+'px';
+
+	for(var i=0; i<window.structContainers.length; i++)
+	{
+		if(window.structContainers[i] && x >= window.structContainerPos[i]["left"] && x <= window.structContainerPos[i]["right"])
+		{
+			if(y > window.structContainerPos[i]["bottom"])
+				window.structContainers[i].scrollTop += 20;
+			if(y < window.structContainerPos[i]["top"])
+				window.structContainers[i].scrollTop -= 20;
+		}
+	}
+
+	return true;
+};
+
+window.Struct_DragStop = function()
+{
+	this.__dragCopyDiv.parentNode.removeChild(this.__dragCopyDiv);
+	this.__dragCopyDiv = null;
+
+	var drag_div = this;
+	if(!drag_div.getAttribute('__bx_path'))
+		drag_div = jsUtils.FindNextSibling(drag_div, "div");
+
+	drag_div.className = 'bx-struct-name';
+
+	var hint = window['structHint'+drag_div.id];
+	if(hint)
+		hint.UnFreeze();
+
+	return true;
+};
+
+window.Struct_DragHover = function(obDrag, x, y)
+{
+	this.className += ' bx-struct-dragover';
+	return true;
+};
+
+window.Struct_DragOut = function(obDrag, x, y)
+{
+	this.className = this.className.replace(/\s*bx-struct-dragover/ig, "");
+	return true;
+};
+
+window.Struct_DragFinish = function(obDrag, x, y, e)
+{
+	this.className = this.className.replace(/\s*bx-struct-dragover/ig, "");
+
+	if(!obDrag.getAttribute('__bx_path'))
+		obDrag = jsUtils.FindNextSibling(obDrag, "div");
+
+	//can't move to itself
+	if(this == obDrag)
+		return true;
+	//can't move to parent folder
+	var enc_from = obDrag.getAttribute('__bx_path');
+	var enc_to = this.getAttribute('__bx_path');
+	var from = unescape(enc_from);
+	var to = unescape(enc_to);
+	if(to.charAt(to.length-1) != '/')
+		to += '/';
+	if(to == from.substring(0, from.lastIndexOf('/')+1))
+		return true;
+	//can't move folder to its subfolder
+	if(to.indexOf(from+'/') == 0)
+		return true;
+
+	var mess;
+	var bFolder = (obDrag.getAttribute('__bx_type') == 'D');
+	if(e.ctrlKey)
+		mess = (bFolder? 'Скопировать папку \"#FROM#\" в папку \"#TO#\"?' : 'Скопировать файл \"#FROM#\" в папку \"#TO#\"?');
+	else
+		mess = (bFolder? 'Переместить папку \"#FROM#\" в папку \"#TO#\"?' : 'Переместить файл \"#FROM#\" в папку \"#TO#\"?');
+
+	mess = mess.replace(/#FROM#/g, from);
+	mess = mess.replace(/#TO#/g, unescape(enc_to));
+	if(confirm(mess))
+		structReload(enc_to, 'action='+(e.ctrlKey? 'copy':'move')+'&from='+enc_from+'&to='+enc_to+'&sessid=8a8840080c9de809014a4885cf792e02');
+
+	return true;
+};
+
+jsDD.Reset();
+//jsDD.registerContainer(BX.findParent(window.structPopup.GetContent(), {tag: 'DIV'}));
+jsDD.registerContainer(BX.WindowManager.Get().GetContent());
+
+</script>
+
+<script bxrunfirst>
+top.BX.loadCSS('/bitrix/themes/.default/modules.css');
+top.BX.loadCSS('/bitrix/js/ui/design-tokens/dist/ui.design-tokens.css');
+top.BX.loadCSS('/bitrix/js/ui/fonts/opensans/ui.font.opensans.css');
+top.BX.loadCSS('/bitrix/js/main/popup/dist/main.popup.bundle.css');
+top.BX.loadCSS('/bitrix/panel/main/popup.css');
+top.BX.loadCSS('/bitrix/js/main/core/css/core_date.css');
+top.BX.loadCSS('/bitrix/js/ui/icon-set/icon-base.css');
+top.BX.loadCSS('/bitrix/js/ui/icon-set/actions/style.css');
+top.BX.loadCSS('/bitrix/js/ui/date-picker/dist/date-picker.bundle.css');
+top.BX.loadCSS('/bitrix/panel/main/admin-public.css');
+</script>
+<script>
+var phpVars = {
+	'ADMIN_THEME_ID': '.default',
+	'LANGUAGE_ID': 'ru',
+	'FORMAT_DATE': 'DD.MM.YYYY',
+	'FORMAT_DATETIME': 'DD.MM.YYYY HH:MI:SS',
+	'opt_context_ctrl': false,
+	'cookiePrefix': 'BITRIX_SM',
+	'titlePrefix': 'k-potolki.intecwork1.ru - ',
+	'bitrix_sessid': '8a8840080c9de809014a4885cf792e02',
+	'messHideMenu': 'Скрыть меню',
+	'messShowMenu': 'Показать меню',
+	'messHideButtons': 'Уменьшить кнопки',
+	'messShowButtons': 'Увеличить кнопки',
+	'messFilterInactive': 'Поиск не используется - показаны все записи',
+	'messFilterActive': 'Используется поиск - показаны только найденные записи',
+	'messFilterLess': 'Скрыть условие поиска',
+	'messLoading': 'Загрузка...',
+	'messMenuLoading': 'Загрузка...',
+	'messMenuLoadingTitle': 'Загружаются пункты меню...',
+	'messNoData': '- Нет данных -',
+	'messExpandTabs': 'Развернуть все вкладки на одну страницу',
+	'messCollapseTabs': 'Свернуть вкладки',
+	'messPanelFixOn': 'Зафиксировать панель на экране',
+	'messPanelFixOff': 'Открепить панель',
+	'messPanelCollapse': 'Скрыть панель',
+	'messPanelExpand': 'Показать панель'
+};
+</script>
+<script>if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script>(window.BX||top.BX).message({"JS_CORE_LOADING":"Загрузка...","JS_CORE_NO_DATA":"- Нет данных -","JS_CORE_WINDOW_CLOSE":"Закрыть","JS_CORE_WINDOW_EXPAND":"Развернуть","JS_CORE_WINDOW_NARROW":"Свернуть в окно","JS_CORE_WINDOW_SAVE":"Сохранить","JS_CORE_WINDOW_CANCEL":"Отменить","JS_CORE_WINDOW_CONTINUE":"Продолжить","JS_CORE_H":"ч","JS_CORE_M":"м","JS_CORE_S":"с","JSADM_AI_HIDE_EXTRA":"Скрыть лишние","JSADM_AI_ALL_NOTIF":"Показать все","JSADM_AUTH_REQ":"Требуется авторизация!","JS_CORE_WINDOW_AUTH":"Войти","JS_CORE_IMAGE_FULL":"Полный размер"});</script>
+
+<script src="/bitrix/js/main/core/core.min.js?1755520026229643"></script>
+
+<script>BX.Runtime.registerExtension({"name":"main.core","namespace":"BX","loaded":true});</script>
+<script>BX.setJSList(["\/bitrix\/js\/main\/core\/core_ajax.js","\/bitrix\/js\/main\/core\/core_promise.js","\/bitrix\/js\/main\/polyfill\/promise\/js\/promise.js","\/bitrix\/js\/main\/loadext\/loadext.js","\/bitrix\/js\/main\/loadext\/extension.js","\/bitrix\/js\/main\/polyfill\/promise\/js\/promise.js","\/bitrix\/js\/main\/polyfill\/find\/js\/find.js","\/bitrix\/js\/main\/polyfill\/includes\/js\/includes.js","\/bitrix\/js\/main\/polyfill\/matches\/js\/matches.js","\/bitrix\/js\/ui\/polyfill\/closest\/js\/closest.js","\/bitrix\/js\/main\/polyfill\/fill\/main.polyfill.fill.js","\/bitrix\/js\/main\/polyfill\/find\/js\/find.js","\/bitrix\/js\/main\/polyfill\/matches\/js\/matches.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/core\/core.js","\/bitrix\/js\/main\/polyfill\/intersectionobserver\/js\/intersectionobserver.js","\/bitrix\/js\/main\/lazyload\/dist\/lazyload.bundle.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/parambag\/dist\/parambag.bundle.js"]);
+</script>
+<script>BX.Runtime.registerExtension({"name":"ui.design-tokens","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ui.fonts.opensans","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"main.popup","namespace":"BX.Main","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"popup","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ls","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"main.pageobject","namespace":"BX","loaded":true});</script>
+<script>(window.BX||top.BX).message({"JS_CORE_LOADING":"Загрузка...","JS_CORE_NO_DATA":"- Нет данных -","JS_CORE_WINDOW_CLOSE":"Закрыть","JS_CORE_WINDOW_EXPAND":"Развернуть","JS_CORE_WINDOW_NARROW":"Свернуть в окно","JS_CORE_WINDOW_SAVE":"Сохранить","JS_CORE_WINDOW_CANCEL":"Отменить","JS_CORE_WINDOW_CONTINUE":"Продолжить","JS_CORE_H":"ч","JS_CORE_M":"м","JS_CORE_S":"с","JSADM_AI_HIDE_EXTRA":"Скрыть лишние","JSADM_AI_ALL_NOTIF":"Показать все","JSADM_AUTH_REQ":"Требуется авторизация!","JS_CORE_WINDOW_AUTH":"Войти","JS_CORE_IMAGE_FULL":"Полный размер"});</script>
+<script>BX.Runtime.registerExtension({"name":"window","namespace":"window","loaded":true});</script>
+<script>(window.BX||top.BX).message({"AMPM_MODE":false});(window.BX||top.BX).message({"MONTH_1":"Январь","MONTH_2":"Февраль","MONTH_3":"Март","MONTH_4":"Апрель","MONTH_5":"Май","MONTH_6":"Июнь","MONTH_7":"Июль","MONTH_8":"Август","MONTH_9":"Сентябрь","MONTH_10":"Октябрь","MONTH_11":"Ноябрь","MONTH_12":"Декабрь","MONTH_1_S":"января","MONTH_2_S":"февраля","MONTH_3_S":"марта","MONTH_4_S":"апреля","MONTH_5_S":"мая","MONTH_6_S":"июня","MONTH_7_S":"июля","MONTH_8_S":"августа","MONTH_9_S":"сентября","MONTH_10_S":"октября","MONTH_11_S":"ноября","MONTH_12_S":"декабря","MON_1":"янв","MON_2":"фев","MON_3":"мар","MON_4":"апр","MON_5":"мая","MON_6":"июн","MON_7":"июл","MON_8":"авг","MON_9":"сен","MON_10":"окт","MON_11":"ноя","MON_12":"дек","DAY_OF_WEEK_0":"Воскресенье","DAY_OF_WEEK_1":"Понедельник","DAY_OF_WEEK_2":"Вторник","DAY_OF_WEEK_3":"Среда","DAY_OF_WEEK_4":"Четверг","DAY_OF_WEEK_5":"Пятница","DAY_OF_WEEK_6":"Суббота","DOW_0":"Вс","DOW_1":"Пн","DOW_2":"Вт","DOW_3":"Ср","DOW_4":"Чт","DOW_5":"Пт","DOW_6":"Сб","FD_SECOND_AGO_0":"#VALUE# секунд назад","FD_SECOND_AGO_1":"#VALUE# секунду назад","FD_SECOND_AGO_10_20":"#VALUE# секунд назад","FD_SECOND_AGO_MOD_1":"#VALUE# секунду назад","FD_SECOND_AGO_MOD_2_4":"#VALUE# секунды назад","FD_SECOND_AGO_MOD_OTHER":"#VALUE# секунд назад","FD_SECOND_DIFF_0":"#VALUE# секунд","FD_SECOND_DIFF_1":"#VALUE# секунда","FD_SECOND_DIFF_10_20":"#VALUE# секунд","FD_SECOND_DIFF_MOD_1":"#VALUE# секунда","FD_SECOND_DIFF_MOD_2_4":"#VALUE# секунды","FD_SECOND_DIFF_MOD_OTHER":"#VALUE# секунд","FD_SECOND_SHORT":"#VALUE#с","FD_MINUTE_AGO_0":"#VALUE# минут назад","FD_MINUTE_AGO_1":"#VALUE# минуту назад","FD_MINUTE_AGO_10_20":"#VALUE# минут назад","FD_MINUTE_AGO_MOD_1":"#VALUE# минуту назад","FD_MINUTE_AGO_MOD_2_4":"#VALUE# минуты назад","FD_MINUTE_AGO_MOD_OTHER":"#VALUE# минут назад","FD_MINUTE_DIFF_0":"#VALUE# минут","FD_MINUTE_DIFF_1":"#VALUE# минута","FD_MINUTE_DIFF_10_20":"#VALUE# минут","FD_MINUTE_DIFF_MOD_1":"#VALUE# минута","FD_MINUTE_DIFF_MOD_2_4":"#VALUE# минуты","FD_MINUTE_DIFF_MOD_OTHER":"#VALUE# минут","FD_MINUTE_0":"#VALUE# минут","FD_MINUTE_1":"#VALUE# минуту","FD_MINUTE_10_20":"#VALUE# минут","FD_MINUTE_MOD_1":"#VALUE# минуту","FD_MINUTE_MOD_2_4":"#VALUE# минуты","FD_MINUTE_MOD_OTHER":"#VALUE# минут","FD_MINUTE_SHORT":"#VALUE#мин","FD_HOUR_AGO_0":"#VALUE# часов назад","FD_HOUR_AGO_1":"#VALUE# час назад","FD_HOUR_AGO_10_20":"#VALUE# часов назад","FD_HOUR_AGO_MOD_1":"#VALUE# час назад","FD_HOUR_AGO_MOD_2_4":"#VALUE# часа назад","FD_HOUR_AGO_MOD_OTHER":"#VALUE# часов назад","FD_HOUR_DIFF_0":"#VALUE# часов","FD_HOUR_DIFF_1":"#VALUE# час","FD_HOUR_DIFF_10_20":"#VALUE# часов","FD_HOUR_DIFF_MOD_1":"#VALUE# час","FD_HOUR_DIFF_MOD_2_4":"#VALUE# часа","FD_HOUR_DIFF_MOD_OTHER":"#VALUE# часов","FD_HOUR_SHORT":"#VALUE#ч","FD_YESTERDAY":"вчера","FD_TODAY":"сегодня","FD_TOMORROW":"завтра","FD_DAY_AGO_0":"#VALUE# дней назад","FD_DAY_AGO_1":"#VALUE# день назад","FD_DAY_AGO_10_20":"#VALUE# дней назад","FD_DAY_AGO_MOD_1":"#VALUE# день назад","FD_DAY_AGO_MOD_2_4":"#VALUE# дня назад","FD_DAY_AGO_MOD_OTHER":"#VALUE# дней назад","FD_DAY_DIFF_0":"#VALUE# дней","FD_DAY_DIFF_1":"#VALUE# день","FD_DAY_DIFF_10_20":"#VALUE# дней","FD_DAY_DIFF_MOD_1":"#VALUE# день","FD_DAY_DIFF_MOD_2_4":"#VALUE# дня","FD_DAY_DIFF_MOD_OTHER":"#VALUE# дней","FD_DAY_AT_TIME":"#DAY# в #TIME#","FD_DAY_SHORT":"#VALUE#д","FD_MONTH_AGO_0":"#VALUE# месяцев назад","FD_MONTH_AGO_1":"#VALUE# месяц назад","FD_MONTH_AGO_10_20":"#VALUE# месяцев назад","FD_MONTH_AGO_MOD_1":"#VALUE# месяц назад","FD_MONTH_AGO_MOD_2_4":"#VALUE# месяца назад","FD_MONTH_AGO_MOD_OTHER":"#VALUE# месяцев назад","FD_MONTH_DIFF_0":"#VALUE# месяцев","FD_MONTH_DIFF_1":"#VALUE# месяц","FD_MONTH_DIFF_10_20":"#VALUE# месяцев","FD_MONTH_DIFF_MOD_1":"#VALUE# месяц","FD_MONTH_DIFF_MOD_2_4":"#VALUE# месяца","FD_MONTH_DIFF_MOD_OTHER":"#VALUE# месяцев","FD_MONTH_SHORT":"#VALUE#мес","FD_YEARS_AGO_0":"#VALUE# лет назад","FD_YEARS_AGO_1":"#VALUE# год назад","FD_YEARS_AGO_10_20":"#VALUE# лет назад","FD_YEARS_AGO_MOD_1":"#VALUE# год назад","FD_YEARS_AGO_MOD_2_4":"#VALUE# года назад","FD_YEARS_AGO_MOD_OTHER":"#VALUE# лет назад","FD_YEARS_DIFF_0":"#VALUE# лет","FD_YEARS_DIFF_1":"#VALUE# год","FD_YEARS_DIFF_10_20":"#VALUE# лет","FD_YEARS_DIFF_MOD_1":"#VALUE# год","FD_YEARS_DIFF_MOD_2_4":"#VALUE# года","FD_YEARS_DIFF_MOD_OTHER":"#VALUE# лет","FD_YEARS_SHORT_0":"#VALUE#л","FD_YEARS_SHORT_1":"#VALUE#г","FD_YEARS_SHORT_10_20":"#VALUE#л","FD_YEARS_SHORT_MOD_1":"#VALUE#г","FD_YEARS_SHORT_MOD_2_4":"#VALUE#г","FD_YEARS_SHORT_MOD_OTHER":"#VALUE#л","CAL_BUTTON":"Выбрать","CAL_TIME_SET":"Установить время","CAL_TIME":"Время","FD_LAST_SEEN_TOMORROW":"завтра в #TIME#","FD_LAST_SEEN_NOW":"только что","FD_LAST_SEEN_TODAY":"сегодня в #TIME#","FD_LAST_SEEN_YESTERDAY":"вчера в #TIME#","FD_LAST_SEEN_MORE_YEAR":"более года назад","FD_UNIT_ORDER":"Y m d H i s","FD_SEPARATOR":"\u0026#32;","FD_SEPARATOR_SHORT":"\u0026#32;"});</script>
+<script type="extension/settings" data-extension="main.date">{"formats":{"FORMAT_DATE":"DD.MM.YYYY","FORMAT_DATETIME":"DD.MM.YYYY HH:MI:SS","SHORT_DATE_FORMAT":"d.m.Y","MEDIUM_DATE_FORMAT":"j M Y","LONG_DATE_FORMAT":"j F Y","DAY_MONTH_FORMAT":"j F","DAY_SHORT_MONTH_FORMAT":"j M","SHORT_DAY_OF_WEEK_MONTH_FORMAT":"D, j F","SHORT_DAY_OF_WEEK_SHORT_MONTH_FORMAT":"D, j M","DAY_OF_WEEK_MONTH_FORMAT":"l, j F","FULL_DATE_FORMAT":"l, j F Y","SHORT_TIME_FORMAT":"H:i","LONG_TIME_FORMAT":"H:i:s"}}</script>
+<script>BX.Runtime.registerExtension({"name":"main.date","namespace":"BX.Main","loaded":true});</script>
+<script>(window.BX||top.BX).message({"WEEK_START":1});</script>
+<script>BX.Runtime.registerExtension({"name":"date","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"fx","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ui.icon-set","namespace":"window","loaded":true});</script>
+<script>BX.Runtime.registerExtension({"name":"ui.icon-set.actions","namespace":"window","loaded":true});</script>
+<script>(window.BX||top.BX).message({"UI_DATE_PICKER_HOURS":"Часы","UI_DATE_PICKER_MINUTES":"Минуты"});</script>
+<script type="extension/settings" data-extension="ui.date-picker">{"locale":"ru","firstWeekDay":1,"weekends":[],"holidays":[],"workdays":[]}</script>
+<script>BX.Runtime.registerExtension({"name":"ui.date-picker","namespace":"BX.UI.DatePicker","loaded":true});</script>
+<script>(window.BX||top.BX).message({"TITLE_PREFIX":"k-potolki.intecwork1.ru - "});(window.BX||top.BX).message({"JSADM_FAV_ADD":"Добавить в избранное","JSADM_FAV_DEL":"Удалить из избранного","JSADM_FAV_ADD_SUC":"Ссылка успешно добавлена в Избранное","JSADM_FAV_ADD_ERR":"Ошибка добавления в Избранное","JSADM_FAV_DEL_SUC":"Ссылка успешно удалена из Избранного","JSADM_FAV_DEL_ERR":"Ошибка удаления из Избранного","JSADM_LIST_SELECTEDALL":"все","JSADM_FLT_NO_NAME":"Без названия","JSADM_FLT_NEW_NAME":"Новый фильтр","JSADM_FLT_SAVE_TITLE":"Сохранить фильтр","JSADM_FLT_SAVE":"Сохранить","JSADM_FLT_DEL_CONFIRM":"Вы уверены, что хотите удалить фильтр?","JSADM_FLT_DEL_ERROR":"Ошибка удаления фильтра","JSADM_FLT_SAVE_ERROR":"Ошибка сохранения фильтра","JSADM_FLT_SAVE_AS":"Сохранить как","JSADM_FLT_DELETE":"Удалить","JSADM_FLT_SHOW_ALL":"Показать все условия","JSADM_FLT_HIDE_ALL":"Скрыть все условия","JSADM_CALEND_PREV":"Предыдущий","JSADM_CALEND_CURR":"Текущий","JSADM_CALEND_NEXT":"Следующий","JSADM_CALEND_PREV_WEEK":"Предыдущая","JSADM_CALEND_CURR_WEEK":"Текущая","JSADM_CALEND_NEXT_WEEK":"Следующая","JSADM_TABS_EXPAND":"Развернуть все вкладки на одну страницу","JSADM_TABS_COLLAPSE":"Свернуть вкладки","JSADM_FILE":"Добавить файл","JSADM_FILE_M":"Добавить файлы","JSADM_PIN_ON":"Прикрепить панель","JSADM_PIN_OFF":"Открепить панель","JSADM_FLT_FOLD":"Свернуть фильтр","JSADM_FLT_UNFOLD":"Развернуть фильтр","JSADM_SP_ON_CLOSE_BY_ESC":"Возможно, внесенные изменения не сохранятся"});</script>
+<script>BX.Runtime.registerExtension({"name":"admin_interface","namespace":"window","loaded":true});</script>
+<script>(window.BX||top.BX).message({"LANGUAGE_ID":"ru","FORMAT_DATE":"DD.MM.YYYY","FORMAT_DATETIME":"DD.MM.YYYY HH:MI:SS","COOKIE_PREFIX":"BITRIX_SM","SERVER_TZ_OFFSET":"18000","UTF_MODE":"Y","USER_ID":"1","SERVER_TIME":1776857924,"USER_TZ_OFFSET":0,"USER_TZ_AUTO":"Y","bitrix_sessid":"8a8840080c9de809014a4885cf792e02"});</script>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="/bitrix/js/main/popup/dist/main.popup.bundle.min.js?175552002666986"></script>
+<script src="/bitrix/js/main/core/core_ls.min.js?17555164962683"></script>
+<script src="/bitrix/js/main/session.min.js?17555164962394"></script>
+<script src="/bitrix/js/main/pageobject/dist/pageobject.bundle.min.js?1755520026531"></script>
+<script src="/bitrix/js/main/core/core_window.min.js?175551649676324"></script>
+<script src="/bitrix/js/main/date/main.date.min.js?175551649621981"></script>
+<script src="/bitrix/js/main/core/core_date.min.js?175551649626661"></script>
+<script src="/bitrix/js/main/core/core_fx.min.js?17555164969768"></script>
+<script src="/bitrix/js/ui/date-picker/dist/date-picker.bundle.min.js?1755516527110751"></script>
+<script src="/bitrix/js/main/core/core_admin_interface.min.js?1755516496110799"></script>
+<script src="/bitrix/js/main/utils.min.js?175551649618721"></script>
+<script src="/bitrix/js/main/hot_keys.min.js?175551649612333"></script>
+<script src="/bitrix/js/main/admin_tools.min.js?175551649645770"></script>
+<script src="/bitrix/js/main/popup_menu.min.js?17555164969738"></script>
+<script src="/bitrix/js/main/admin_search.min.js?17555164964897"></script>
+<script>
+BX.message({"SessExpired": 'Ваш сеанс работы с сайтом завершен из-за отсутствия активности в течение 24 мин. Введенные на странице данные не будут сохранены. Скопируйте их перед тем, как закроете или обновите страницу.'});
+bxSession.Expand('8a8840080c9de809014a4885cf792e02.cc8faa1ec4fd3c3503814f8a5e6216a450c12084b1356940790aa394b29130cd');
+</script>
+
+
+
+		<script>
+			var currentWindow = top.window;
+			if (top.BX.SidePanel && top.BX.SidePanel.Instance && top.BX.SidePanel.Instance.getTopSlider())
+			{
+				currentWindow = top.BX.SidePanel.Instance.getTopSlider().getWindow();
+			}
+			var currentPopup = currentWindow.BX.WindowManager.Get();
+			if (currentPopup)
+			{
+				currentPopup.SetTitle('Структура сайта');
+			}
+		</script>
+		<script>	
+		BX.WindowManager.Get().SetIcon('bx-structure');
+	
+BX.WindowManager.Get().SetHead('<p><b>Управление структурой сайта<\/b><\/p>\n<div class=\"bx-struct-settings\" onclick=\"structShowSettingsMenu(this)\" onmouseover=\"this.className+=\' bx-struct-settings-over\'\" onmouseout=\"this.className=this.className.replace(/\\s*bx-struct-settings-over/ig, \'\')\" title=\"Меню настроек\">Настройки<\/div>\n<div class=\"bx-struct-settings bx-struct-button\" onclick=\"structOpenDirs(this)\" onmouseover=\"this.className+=\' bx-struct-settings-over\'\" onmouseout=\"this.className=this.className.replace(/\\s*bx-struct-settings-over/ig, \'\')\" title=\"Показать разделы в отдельном окне\">Разделы<\/div>\n<br />\n<br style=\"clear:both;\" />\n');</script>
+<form name="bx_popup_form">
+<input type="hidden" name="sessid" id="sessid" value="8a8840080c9de809014a4885cf792e02" />
+<div id="structure_content">
+<div class="bx-struct-item"><div id="sign6666cd76f96956469e7be39d750cc7d9" class="bx-struct-minus" onclick="structGetSubDir(this, 'dir6666cd76f96956469e7be39d750cc7d9', '%2F', false)"></div>
+				<div class="bx-struct-dir" id="icon6666cd76f96956469e7be39d750cc7d9"></div>
+				<div id="item6666cd76f96956469e7be39d750cc7d9" __bx_path="%2F" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign6666cd76f96956469e7be39d750cc7d9')">/</div>
+				<div style="clear:both;"></div>
+				<div id="dir6666cd76f96956469e7be39d750cc7d9" class="bx-struct-sub" style="display:block"><div class="bx-struct-item"><div id="sign245f6b8390ae1127060d63e5a65c1033" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir245f6b8390ae1127060d63e5a65c1033', '%2Fsuccess', false)"></div>
+				<div class="bx-struct-dir" id="icon245f6b8390ae1127060d63e5a65c1033"></div>
+				<div id="item245f6b8390ae1127060d63e5a65c1033" __bx_path="%2Fsuccess" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign245f6b8390ae1127060d63e5a65c1033')">/success/</div>
+				<div style="clear:both;"></div>
+				<div id="dir245f6b8390ae1127060d63e5a65c1033" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign3f34eaea6847bbd983783adb93ab3ad2" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir3f34eaea6847bbd983783adb93ab3ad2', '%2Fajax', false)"></div>
+				<div class="bx-struct-dir" id="icon3f34eaea6847bbd983783adb93ab3ad2"></div>
+				<div id="item3f34eaea6847bbd983783adb93ab3ad2" __bx_path="%2Fajax" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign3f34eaea6847bbd983783adb93ab3ad2')">ajax</div>
+				<div style="clear:both;"></div>
+				<div id="dir3f34eaea6847bbd983783adb93ab3ad2" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign02340b34a53968d4da726db2ec6bd199" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir02340b34a53968d4da726db2ec6bd199', '%2Fkatalog', false)"></div>
+				<div class="bx-struct-dir" id="icon02340b34a53968d4da726db2ec6bd199"></div>
+				<div id="item02340b34a53968d4da726db2ec6bd199" __bx_path="%2Fkatalog" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign02340b34a53968d4da726db2ec6bd199')">katalog</div>
+				<div style="clear:both;"></div>
+				<div id="dir02340b34a53968d4da726db2ec6bd199" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign4635f8d756ebec57aacd38f7322bf65c" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir4635f8d756ebec57aacd38f7322bf65c', '%2Fkp_pdf', false)"></div>
+				<div class="bx-struct-dir" id="icon4635f8d756ebec57aacd38f7322bf65c"></div>
+				<div id="item4635f8d756ebec57aacd38f7322bf65c" __bx_path="%2Fkp_pdf" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign4635f8d756ebec57aacd38f7322bf65c')">kp_pdf</div>
+				<div style="clear:both;"></div>
+				<div id="dir4635f8d756ebec57aacd38f7322bf65c" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="signb98e8d3de4699f173d998388a0d64f97" class="bx-struct-plus" onclick="structGetSubDir(this, 'dirb98e8d3de4699f173d998388a0d64f97', '%2Flocale', false)"></div>
+				<div class="bx-struct-dir" id="iconb98e8d3de4699f173d998388a0d64f97"></div>
+				<div id="itemb98e8d3de4699f173d998388a0d64f97" __bx_path="%2Flocale" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('signb98e8d3de4699f173d998388a0d64f97')">locale</div>
+				<div style="clear:both;"></div>
+				<div id="dirb98e8d3de4699f173d998388a0d64f97" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign00fffecca9ed26eb2b3afd3b4f0ac9e3" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir00fffecca9ed26eb2b3afd3b4f0ac9e3', '%2Fnatyazhnye-potolki-tseny', false)"></div>
+				<div class="bx-struct-dir" id="icon00fffecca9ed26eb2b3afd3b4f0ac9e3"></div>
+				<div id="item00fffecca9ed26eb2b3afd3b4f0ac9e3" __bx_path="%2Fnatyazhnye-potolki-tseny" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign00fffecca9ed26eb2b3afd3b4f0ac9e3')">natyazhnye-potolki-tseny/</div>
+				<div style="clear:both;"></div>
+				<div id="dir00fffecca9ed26eb2b3afd3b4f0ac9e3" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="signb950d8e37b741cbec7b8486d58b76b4c" class="bx-struct-plus" onclick="structGetSubDir(this, 'dirb950d8e37b741cbec7b8486d58b76b4c', '%2Fshares', false)"></div>
+				<div class="bx-struct-dir" id="iconb950d8e37b741cbec7b8486d58b76b4c"></div>
+				<div id="itemb950d8e37b741cbec7b8486d58b76b4c" __bx_path="%2Fshares" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('signb950d8e37b741cbec7b8486d58b76b4c')">Акции</div>
+				<div style="clear:both;"></div>
+				<div id="dirb950d8e37b741cbec7b8486d58b76b4c" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="signc061e150208a7ab43c1b0b723b79816b" class="bx-struct-plus" onclick="structGetSubDir(this, 'dirc061e150208a7ab43c1b0b723b79816b', '%2Fblog', false)"></div>
+				<div class="bx-struct-dir" id="iconc061e150208a7ab43c1b0b723b79816b"></div>
+				<div id="itemc061e150208a7ab43c1b0b723b79816b" __bx_path="%2Fblog" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('signc061e150208a7ab43c1b0b723b79816b')">Блог</div>
+				<div style="clear:both;"></div>
+				<div id="dirc061e150208a7ab43c1b0b723b79816b" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign0e66945fd9a6fc3be0020da58f786355" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir0e66945fd9a6fc3be0020da58f786355', '%2Fvideo', false)"></div>
+				<div class="bx-struct-dir" id="icon0e66945fd9a6fc3be0020da58f786355"></div>
+				<div id="item0e66945fd9a6fc3be0020da58f786355" __bx_path="%2Fvideo" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign0e66945fd9a6fc3be0020da58f786355')">Видеогалерея</div>
+				<div style="clear:both;"></div>
+				<div id="dir0e66945fd9a6fc3be0020da58f786355" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign4146ec82a0f0a638db9293a0c2039e6b" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir4146ec82a0f0a638db9293a0c2039e6b', '%2Flogin', false)"></div>
+				<div class="bx-struct-dir" id="icon4146ec82a0f0a638db9293a0c2039e6b"></div>
+				<div id="item4146ec82a0f0a638db9293a0c2039e6b" __bx_path="%2Flogin" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign4146ec82a0f0a638db9293a0c2039e6b')">Вход на сайт</div>
+				<div style="clear:both;"></div>
+				<div id="dir4146ec82a0f0a638db9293a0c2039e6b" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign5da764a700887939bdd8c04e9606c36e" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir5da764a700887939bdd8c04e9606c36e', '%2Fcatalog', false)"></div>
+				<div class="bx-struct-dir" id="icon5da764a700887939bdd8c04e9606c36e"></div>
+				<div id="item5da764a700887939bdd8c04e9606c36e" __bx_path="%2Fcatalog" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign5da764a700887939bdd8c04e9606c36e')">Каталог товаров</div>
+				<div style="clear:both;"></div>
+				<div id="dir5da764a700887939bdd8c04e9606c36e" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign386e28e59253ce448fadf003d324fdb8" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir386e28e59253ce448fadf003d324fdb8', '%2Fcontacts', false)"></div>
+				<div class="bx-struct-dir" id="icon386e28e59253ce448fadf003d324fdb8"></div>
+				<div id="item386e28e59253ce448fadf003d324fdb8" __bx_path="%2Fcontacts" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign386e28e59253ce448fadf003d324fdb8')">Контакты</div>
+				<div style="clear:both;"></div>
+				<div id="dir386e28e59253ce448fadf003d324fdb8" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="signb803b14a24e0c0d4445cbae1557790a6" class="bx-struct-plus" onclick="structGetSubDir(this, 'dirb803b14a24e0c0d4445cbae1557790a6', '%2Fcompany', false)"></div>
+				<div class="bx-struct-dir" id="iconb803b14a24e0c0d4445cbae1557790a6"></div>
+				<div id="itemb803b14a24e0c0d4445cbae1557790a6" __bx_path="%2Fcompany" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('signb803b14a24e0c0d4445cbae1557790a6')">О компании</div>
+				<div style="clear:both;"></div>
+				<div id="dirb803b14a24e0c0d4445cbae1557790a6" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign18fc53a52a033fe75f7d0542124ca8c0" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir18fc53a52a033fe75f7d0542124ca8c0', '%2Fsearch', false)"></div>
+				<div class="bx-struct-dir" id="icon18fc53a52a033fe75f7d0542124ca8c0"></div>
+				<div id="item18fc53a52a033fe75f7d0542124ca8c0" __bx_path="%2Fsearch" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign18fc53a52a033fe75f7d0542124ca8c0')">Поиск</div>
+				<div style="clear:both;"></div>
+				<div id="dir18fc53a52a033fe75f7d0542124ca8c0" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign4c4c3763b53845adc8ce054b07b5fd92" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir4c4c3763b53845adc8ce054b07b5fd92', '%2Fhelp', false)"></div>
+				<div class="bx-struct-dir" id="icon4c4c3763b53845adc8ce054b07b5fd92"></div>
+				<div id="item4c4c3763b53845adc8ce054b07b5fd92" __bx_path="%2Fhelp" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign4c4c3763b53845adc8ce054b07b5fd92')">Помощь</div>
+				<div style="clear:both;"></div>
+				<div id="dir4c4c3763b53845adc8ce054b07b5fd92" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign70e1733efe56e20a6edcb96632119b4b" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir70e1733efe56e20a6edcb96632119b4b', '%2Fprojects', false)"></div>
+				<div class="bx-struct-dir" id="icon70e1733efe56e20a6edcb96632119b4b"></div>
+				<div id="item70e1733efe56e20a6edcb96632119b4b" __bx_path="%2Fprojects" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign70e1733efe56e20a6edcb96632119b4b')">Проекты</div>
+				<div style="clear:both;"></div>
+				<div id="dir70e1733efe56e20a6edcb96632119b4b" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign8d10e3f5fbf45d7033bf050f23b7a6ed" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir8d10e3f5fbf45d7033bf050f23b7a6ed', '%2Fservices', false)"></div>
+				<div class="bx-struct-dir" id="icon8d10e3f5fbf45d7033bf050f23b7a6ed"></div>
+				<div id="item8d10e3f5fbf45d7033bf050f23b7a6ed" __bx_path="%2Fservices" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign8d10e3f5fbf45d7033bf050f23b7a6ed')">Услуги</div>
+				<div style="clear:both;"></div>
+				<div id="dir8d10e3f5fbf45d7033bf050f23b7a6ed" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="sign12ee57ce38e117d53557bb3f14d66d3a" class="bx-struct-plus" onclick="structGetSubDir(this, 'dir12ee57ce38e117d53557bb3f14d66d3a', '%2Fphoto', false)"></div>
+				<div class="bx-struct-dir" id="icon12ee57ce38e117d53557bb3f14d66d3a"></div>
+				<div id="item12ee57ce38e117d53557bb3f14d66d3a" __bx_path="%2Fphoto" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('sign12ee57ce38e117d53557bb3f14d66d3a')">Фотогалерея</div>
+				<div style="clear:both;"></div>
+				<div id="dir12ee57ce38e117d53557bb3f14d66d3a" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div id="signfdae710b1d34bd6145c1c24a3b7c6546" class="bx-struct-plus" onclick="structGetSubDir(this, 'dirfdae710b1d34bd6145c1c24a3b7c6546', '%2Fpotolki-tseny', false)"></div>
+				<div class="bx-struct-dir" id="iconfdae710b1d34bd6145c1c24a3b7c6546"></div>
+				<div id="itemfdae710b1d34bd6145c1c24a3b7c6546" __bx_path="%2Fpotolki-tseny" __bx_type="D" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowDirMenu(this, false, {&quot;create_file&quot;:true,&quot;create_folder&quot;:true,&quot;edit_folder&quot;:true,&quot;edit_perm&quot;:true,&quot;del_folder&quot;:true})" ondblclick="structGetSubdirAction('signfdae710b1d34bd6145c1c24a3b7c6546')">Цены</div>
+				<div style="clear:both;"></div>
+				<div id="dirfdae710b1d34bd6145c1c24a3b7c6546" class="bx-struct-sub" style="display:none"></div></div><div class="bx-struct-item"><div style="float:left"></div><div class="bx-struct-file" id="icone251273eb74a8ee3f661a7af00915af1"></div>
+				<div id="iteme251273eb74a8ee3f661a7af00915af1" __bx_path="%2Findex.php" __bx_type="F" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowFileMenu(this, {&quot;edit_file&quot;:true,&quot;edit_perm&quot;:true,&quot;del_file&quot;:true})" ondblclick="structEditFileAction(this)">K-potolki</div>
+				<div style="clear:both;"></div></div><div class="bx-struct-item"><div style="float:left"></div><div class="bx-struct-file" id="icon0dab2d8b62d9bc292c6c1ef9538c848c"></div>
+				<div id="item0dab2d8b62d9bc292c6c1ef9538c848c" __bx_path="%2Ftitle123.php" __bx_type="F" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowFileMenu(this, {&quot;edit_file&quot;:true,&quot;edit_perm&quot;:true,&quot;del_file&quot;:true})" ondblclick="structEditFileAction(this)">Title123</div>
+				<div style="clear:both;"></div></div><div class="bx-struct-item"><div style="float:left"></div><div class="bx-struct-file" id="icond1546d731a9f30cc80127d57142a482b"></div>
+				<div id="itemd1546d731a9f30cc80127d57142a482b" __bx_path="%2Findex.html" __bx_type="F" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowFileMenu(this, {&quot;edit_file&quot;:true,&quot;edit_perm&quot;:true,&quot;del_file&quot;:true})" ondblclick="structEditFileAction(this)">Website k-potolki.intecwork1.ru is ready. The content is to be added</div>
+				<div style="clear:both;"></div></div><div class="bx-struct-item"><div style="float:left"></div><div class="bx-struct-file" id="icon23c53773c34f8f78b9ca6fc985db6b4e"></div>
+				<div id="item23c53773c34f8f78b9ca6fc985db6b4e" __bx_path="%2F404.php" __bx_type="F" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowFileMenu(this, {&quot;edit_file&quot;:true,&quot;edit_perm&quot;:true,&quot;del_file&quot;:true})" ondblclick="structEditFileAction(this)">Страница не найдена</div>
+				<div style="clear:both;"></div></div><div class="bx-struct-item"><div style="float:left"></div><div class="bx-struct-file" id="iconbf6813c2bc0becb369a8d8367b6b77db"></div>
+				<div id="itembf6813c2bc0becb369a8d8367b6b77db" __bx_path="%2Ftest.php" __bx_type="F" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowFileMenu(this, {&quot;edit_file&quot;:true,&quot;edit_perm&quot;:true,&quot;del_file&quot;:true})" ondblclick="structEditFileAction(this)">Тест</div>
+				<div style="clear:both;"></div></div><div class="bx-struct-item"><div style="float:left"></div><div class="bx-struct-file" id="icon2868d6cf0b8fd25b3fe1ff1b367ea9d6"></div>
+				<div id="item2868d6cf0b8fd25b3fe1ff1b367ea9d6" __bx_path="%2Ftseny.php" __bx_type="F" class="bx-struct-name" onmouseover="structNameOver(this)" onmouseout="structNameOut(this)" onclick="structShowFileMenu(this, {&quot;edit_file&quot;:true,&quot;edit_perm&quot;:true,&quot;del_file&quot;:true})" ondblclick="structEditFileAction(this)">Цены</div>
+				<div style="clear:both;"></div></div><script>window.structHintitem245f6b8390ae1127060d63e5a65c1033 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>success<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>23.10.2025 21:12:03<\/td><\/tr><\/table>', document.getElementById('item245f6b8390ae1127060d63e5a65c1033')); window.structHintitem3f34eaea6847bbd983783adb93ab3ad2 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>ajax<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>28.10.2025 20:47:49<\/td><\/tr><\/table>', document.getElementById('item3f34eaea6847bbd983783adb93ab3ad2')); window.structHintitem02340b34a53968d4da726db2ec6bd199 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>katalog<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>06.04.2026 12:25:23<\/td><\/tr><\/table>', document.getElementById('item02340b34a53968d4da726db2ec6bd199')); window.structHintitem4635f8d756ebec57aacd38f7322bf65c = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>kp_pdf<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>26.11.2025 14:47:31<\/td><\/tr><\/table>', document.getElementById('item4635f8d756ebec57aacd38f7322bf65c')); window.structHintitemb98e8d3de4699f173d998388a0d64f97 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>locale<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>23.10.2025 20:14:22<\/td><\/tr><\/table>', document.getElementById('itemb98e8d3de4699f173d998388a0d64f97')); window.structHintitem00fffecca9ed26eb2b3afd3b4f0ac9e3 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>natyazhnye-potolki-tseny<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.10.2025 14:24:41<\/td><\/tr><\/table>', document.getElementById('item00fffecca9ed26eb2b3afd3b4f0ac9e3')); window.structHintitemb950d8e37b741cbec7b8486d58b76b4c = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>shares<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.10.2025 14:27:36<\/td><\/tr><\/table>', document.getElementById('itemb950d8e37b741cbec7b8486d58b76b4c')); window.structHintitemc061e150208a7ab43c1b0b723b79816b = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>blog<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.10.2025 14:21:27<\/td><\/tr><\/table>', document.getElementById('itemc061e150208a7ab43c1b0b723b79816b')); window.structHintitem0e66945fd9a6fc3be0020da58f786355 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>video<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>18.08.2025 22:26:35<\/td><\/tr><\/table>', document.getElementById('item0e66945fd9a6fc3be0020da58f786355')); window.structHintitem4146ec82a0f0a638db9293a0c2039e6b = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>login<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>18.08.2025 16:32:32<\/td><\/tr><\/table>', document.getElementById('item4146ec82a0f0a638db9293a0c2039e6b')); window.structHintitem5da764a700887939bdd8c04e9606c36e = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>catalog<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.11.2025 17:11:38<\/td><\/tr><\/table>', document.getElementById('item5da764a700887939bdd8c04e9606c36e')); window.structHintitem386e28e59253ce448fadf003d324fdb8 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>contacts<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>03.03.2026 15:57:17<\/td><\/tr><\/table>', document.getElementById('item386e28e59253ce448fadf003d324fdb8')); window.structHintitemb803b14a24e0c0d4445cbae1557790a6 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>company<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>26.11.2025 20:09:05<\/td><\/tr><\/table>', document.getElementById('itemb803b14a24e0c0d4445cbae1557790a6')); window.structHintitem18fc53a52a033fe75f7d0542124ca8c0 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>search<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>18.08.2025 16:32:32<\/td><\/tr><\/table>', document.getElementById('item18fc53a52a033fe75f7d0542124ca8c0')); window.structHintitem4c4c3763b53845adc8ce054b07b5fd92 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>help<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>18.08.2025 22:26:35<\/td><\/tr><\/table>', document.getElementById('item4c4c3763b53845adc8ce054b07b5fd92')); window.structHintitem70e1733efe56e20a6edcb96632119b4b = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>projects<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.10.2025 14:26:13<\/td><\/tr><\/table>', document.getElementById('item70e1733efe56e20a6edcb96632119b4b')); window.structHintitem8d10e3f5fbf45d7033bf050f23b7a6ed = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>services<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.10.2025 14:27:45<\/td><\/tr><\/table>', document.getElementById('item8d10e3f5fbf45d7033bf050f23b7a6ed')); window.structHintitem12ee57ce38e117d53557bb3f14d66d3a = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>photo<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>02.10.2025 14:26:02<\/td><\/tr><\/table>', document.getElementById('item12ee57ce38e117d53557bb3f14d66d3a')); window.structHintitemfdae710b1d34bd6145c1c24a3b7c6546 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>potolki-tseny<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>09.10.2025 19:53:54<\/td><\/tr><\/table>', document.getElementById('itemfdae710b1d34bd6145c1c24a3b7c6546')); window.structHintiteme251273eb74a8ee3f661a7af00915af1 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Файл<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>index.php<\/td><\/tr><tr><td class=\"bx-grey\">Размер:<\/td><td>213 Байт<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>03.03.2026 16:00:09<\/td><\/tr><\/table>', document.getElementById('iteme251273eb74a8ee3f661a7af00915af1')); window.structHintitem0dab2d8b62d9bc292c6c1ef9538c848c = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Файл<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>title123.php<\/td><\/tr><tr><td class=\"bx-grey\">Размер:<\/td><td>158 Байт<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>03.03.2026 16:00:09<\/td><\/tr><\/table>', document.getElementById('item0dab2d8b62d9bc292c6c1ef9538c848c')); window.structHintitemd1546d731a9f30cc80127d57142a482b = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Файл<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>index.html<\/td><\/tr><tr><td class=\"bx-grey\">Размер:<\/td><td>12,153 Байт<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>18.08.2025 12:41:28<\/td><\/tr><\/table>', document.getElementById('itemd1546d731a9f30cc80127d57142a482b')); window.structHintitem23c53773c34f8f78b9ca6fc985db6b4e = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Файл<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>404.php<\/td><\/tr><tr><td class=\"bx-grey\">Размер:<\/td><td>4,251 Байт<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>03.03.2026 16:00:09<\/td><\/tr><\/table>', document.getElementById('item23c53773c34f8f78b9ca6fc985db6b4e')); window.structHintitembf6813c2bc0becb369a8d8367b6b77db = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Файл<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>test.php<\/td><\/tr><tr><td class=\"bx-grey\">Размер:<\/td><td>171 Байт<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>03.03.2026 16:00:09<\/td><\/tr><\/table>', document.getElementById('itembf6813c2bc0becb369a8d8367b6b77db')); window.structHintitem2868d6cf0b8fd25b3fe1ff1b367ea9d6 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Файл<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>tseny.php<\/td><\/tr><tr><td class=\"bx-grey\">Размер:<\/td><td>171 Байт<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>03.03.2026 16:00:09<\/td><\/tr><\/table>', document.getElementById('item2868d6cf0b8fd25b3fe1ff1b367ea9d6')); </script><script>structRegisterDD(['item245f6b8390ae1127060d63e5a65c1033', 'icon245f6b8390ae1127060d63e5a65c1033', 'item3f34eaea6847bbd983783adb93ab3ad2', 'icon3f34eaea6847bbd983783adb93ab3ad2', 'item02340b34a53968d4da726db2ec6bd199', 'icon02340b34a53968d4da726db2ec6bd199', 'item4635f8d756ebec57aacd38f7322bf65c', 'icon4635f8d756ebec57aacd38f7322bf65c', 'itemb98e8d3de4699f173d998388a0d64f97', 'iconb98e8d3de4699f173d998388a0d64f97', 'item00fffecca9ed26eb2b3afd3b4f0ac9e3', 'icon00fffecca9ed26eb2b3afd3b4f0ac9e3', 'itemb950d8e37b741cbec7b8486d58b76b4c', 'iconb950d8e37b741cbec7b8486d58b76b4c', 'itemc061e150208a7ab43c1b0b723b79816b', 'iconc061e150208a7ab43c1b0b723b79816b', 'item0e66945fd9a6fc3be0020da58f786355', 'icon0e66945fd9a6fc3be0020da58f786355', 'item4146ec82a0f0a638db9293a0c2039e6b', 'icon4146ec82a0f0a638db9293a0c2039e6b', 'item5da764a700887939bdd8c04e9606c36e', 'icon5da764a700887939bdd8c04e9606c36e', 'item386e28e59253ce448fadf003d324fdb8', 'icon386e28e59253ce448fadf003d324fdb8', 'itemb803b14a24e0c0d4445cbae1557790a6', 'iconb803b14a24e0c0d4445cbae1557790a6', 'item18fc53a52a033fe75f7d0542124ca8c0', 'icon18fc53a52a033fe75f7d0542124ca8c0', 'item4c4c3763b53845adc8ce054b07b5fd92', 'icon4c4c3763b53845adc8ce054b07b5fd92', 'item70e1733efe56e20a6edcb96632119b4b', 'icon70e1733efe56e20a6edcb96632119b4b', 'item8d10e3f5fbf45d7033bf050f23b7a6ed', 'icon8d10e3f5fbf45d7033bf050f23b7a6ed', 'item12ee57ce38e117d53557bb3f14d66d3a', 'icon12ee57ce38e117d53557bb3f14d66d3a', 'itemfdae710b1d34bd6145c1c24a3b7c6546', 'iconfdae710b1d34bd6145c1c24a3b7c6546', 'iteme251273eb74a8ee3f661a7af00915af1', 'icone251273eb74a8ee3f661a7af00915af1', 'item0dab2d8b62d9bc292c6c1ef9538c848c', 'icon0dab2d8b62d9bc292c6c1ef9538c848c', 'itemd1546d731a9f30cc80127d57142a482b', 'icond1546d731a9f30cc80127d57142a482b', 'item23c53773c34f8f78b9ca6fc985db6b4e', 'icon23c53773c34f8f78b9ca6fc985db6b4e', 'itembf6813c2bc0becb369a8d8367b6b77db', 'iconbf6813c2bc0becb369a8d8367b6b77db', 'item2868d6cf0b8fd25b3fe1ff1b367ea9d6', 'icon2868d6cf0b8fd25b3fe1ff1b367ea9d6'], ['item245f6b8390ae1127060d63e5a65c1033', 'item3f34eaea6847bbd983783adb93ab3ad2', 'item02340b34a53968d4da726db2ec6bd199', 'item4635f8d756ebec57aacd38f7322bf65c', 'itemb98e8d3de4699f173d998388a0d64f97', 'item00fffecca9ed26eb2b3afd3b4f0ac9e3', 'itemb950d8e37b741cbec7b8486d58b76b4c', 'itemc061e150208a7ab43c1b0b723b79816b', 'item0e66945fd9a6fc3be0020da58f786355', 'item4146ec82a0f0a638db9293a0c2039e6b', 'item5da764a700887939bdd8c04e9606c36e', 'item386e28e59253ce448fadf003d324fdb8', 'itemb803b14a24e0c0d4445cbae1557790a6', 'item18fc53a52a033fe75f7d0542124ca8c0', 'item4c4c3763b53845adc8ce054b07b5fd92', 'item70e1733efe56e20a6edcb96632119b4b', 'item8d10e3f5fbf45d7033bf050f23b7a6ed', 'item12ee57ce38e117d53557bb3f14d66d3a', 'itemfdae710b1d34bd6145c1c24a3b7c6546']);</script></div></div><script>window.structHintitem6666cd76f96956469e7be39d750cc7d9 = new BXHint('<table cellspacing=\"0\" border=\"0\"><tr><td colspan=\"2\"><b>Папка<\/b><\/td><\/tr><tr><td class=\"bx-grey\">Название:<\/td><td>/<\/td><\/tr><tr><td class=\"bx-grey\">Изменен:<\/td><td>06.04.2026 12:25:21<\/td><\/tr><tr valign=\"top\"><td class=\"bx-grey\">description:<\/td><td>Интернет-магазин<\/td><\/tr><tr valign=\"top\"><td class=\"bx-grey\">keywords:<\/td><td>Купить, Интернет-магазин<\/td><\/tr><\/table>', document.getElementById('item6666cd76f96956469e7be39d750cc7d9')); </script><script>structRegisterDD([], ['item6666cd76f96956469e7be39d750cc7d9']);</script></div>
+<script>BX.WindowManager.Get().SetButtons([BX.WindowManager.Get().btnClose]);</script>

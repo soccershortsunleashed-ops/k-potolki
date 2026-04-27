@@ -1,0 +1,13 @@
+{
+  "TITLE": "Видео установки натяжных потолков в Москве | К-Потолки",
+  "DESCRIPTION": "Видео установки натяжных потолков и готовых дизайнерских решений. На сайте находится подборка видео для простоты выбора дизайна натяжного потолка. Осуществляем установку в Москве. Звоните и мы поможем с выбором и оформлением заказа!",
+  "KEYWORDS": "",
+  "PAGE_TITLE": "Видео установки натяжных потолков в Москве | К-Потолки",
+  "NAV_CHAIN": " > ",
+  "OG_TITLE": "Видео натяжных потолков в Москве",
+  "OG_DESCRIPTION": "Видео установки натяжных потолков и готовых дизайнерских решений. На сайте находится подборка видео для простоты выбора дизайна натяжного потолка.",
+  "OG_IMAGE": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+  "CANONICAL_URL": "https://k-potolki.ru/katalog/natyazhnye-potolki-video",
+  "ROBOTS": "follow, index",
+  "SCHEMA_ORG_JSON": "[\n  {\n    \"type\": \"json-ld\",\n    \"data\": {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Organization\",\n      \"url\": \"https://k-potolki.ru/\",\n      \"name\": \"К-Потолки\",\n      \"image\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"logo\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"г. Москва, ул. Амурская, дом 15 корп. 1, офис 25\",\n        \"addressLocality\": \"Москва\",\n        \"addressRegion\": \"Московская область\"\n      },\n      \"telephone\": \"+7 (495) 966-38-84\",\n      \"email\": \"info@k-potolki.ru\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/BreadcrumbList\",\n    \"properties\": {\n      \"itemListElement\": \"Каталог\",\n      \"item\": \"Каталог\",\n      \"name\": \"Каталог\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Каталог\",\n      \"name\": \"Каталог\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"https://schema.org/OfferCatalog\",\n    \"properties\": {}\n  }\n]"
+}

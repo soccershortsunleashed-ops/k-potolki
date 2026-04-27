@@ -1,0 +1,13 @@
+{
+  "TITLE": "Примеры наших работ по натяжным потолкам, фото и цены в Москве | К-Потолки",
+  "DESCRIPTION": "Примеры установленных натяжных потолков компанией К-потолки в Москве с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!",
+  "KEYWORDS": "",
+  "PAGE_TITLE": "Примеры наших работ по натяжным потолкам, фото и цены в Москве | К-Потолки",
+  "NAV_CHAIN": " > ",
+  "OG_TITLE": "Наши работы в Москве",
+  "OG_DESCRIPTION": "Примеры установленных натяжных потолков компанией \"К-потолки\" с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!",
+  "OG_IMAGE": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+  "CANONICAL_URL": "https://k-potolki.ru/katalog/nashi-raboty",
+  "ROBOTS": "follow, index",
+  "SCHEMA_ORG_JSON": "[\n  {\n    \"type\": \"json-ld\",\n    \"data\": {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Organization\",\n      \"url\": \"https://k-potolki.ru/\",\n      \"name\": \"К-Потолки\",\n      \"image\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"logo\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"г. Москва, ул. Амурская, дом 15 корп. 1, офис 25\",\n        \"addressLocality\": \"Москва\",\n        \"addressRegion\": \"Московская область\"\n      },\n      \"telephone\": \"+7 (495) 966-38-84\",\n      \"email\": \"info@k-potolki.ru\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/BreadcrumbList\",\n    \"properties\": {\n      \"itemListElement\": \"Наши работы\",\n      \"item\": \"Главная\",\n      \"name\": \"Наши работы\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"name\": \"Наши работы\",\n      \"position\": \"2\"\n    }\n  }\n]"
+}

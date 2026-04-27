@@ -1,0 +1,13 @@
+{
+  "TITLE": "Затопили натяжной потолок - что делать и как убрать воду в Москве | К-Потолки",
+  "DESCRIPTION": "Слив воды с натяжного потолка по низкой цене. Быстрый ремонт. Гарантия 15 лет. Осуществляем установку в Москве. Звоните и мы поможем с выбором и оформлением заказа!",
+  "KEYWORDS": "",
+  "PAGE_TITLE": "Затопили натяжной потолок - что делать и как убрать воду в Москве | К-Потолки",
+  "NAV_CHAIN": " > ",
+  "OG_TITLE": "Слив воды с натяжного потолка в Москве",
+  "OG_DESCRIPTION": "Если в квартире затопили натяжной потолок и вы не знаете что делать и как убрать воду! Звоните +7(495)5186455 и мы придём к Вам на помощь!",
+  "OG_IMAGE": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+  "CANONICAL_URL": "https://k-potolki.ru/katalog/sliv-vody",
+  "ROBOTS": "follow, index",
+  "SCHEMA_ORG_JSON": "[\n  {\n    \"type\": \"json-ld\",\n    \"data\": {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Organization\",\n      \"url\": \"https://k-potolki.ru/\",\n      \"name\": \"К-Потолки\",\n      \"image\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"logo\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"г. Москва, ул. Амурская, дом 15 корп. 1, офис 25\",\n        \"addressLocality\": \"Москва\",\n        \"addressRegion\": \"Московская область\"\n      },\n      \"telephone\": \"+7 (495) 966-38-84\",\n      \"email\": \"info@k-potolki.ru\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/BreadcrumbList\",\n    \"properties\": {\n      \"itemListElement\": \"Каталог\",\n      \"item\": \"Каталог\",\n      \"name\": \"Каталог\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Каталог\",\n      \"name\": \"Каталог\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"https://schema.org/Article\",\n    \"properties\": {\n      \"headline\": \"Слив воды с натяжного потолка\",\n      \"description\": \"Теневые натяжные потолки Euro Kraab — аккуратная тень по периметру, профессиональный монтаж в Москве и области.\",\n      \"datePublished\": \"2019-10-27T12:47:24+03:00\",\n      \"dateModified\": \"2025-04-28T18:08:38+03:00\"\n    }\n  }\n]"
+}

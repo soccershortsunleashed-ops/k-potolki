@@ -1,0 +1,18 @@
+{
+  "base_url": "https://k-potolki.ru",
+  "date": "2026-04-23",
+  "seeds_total": 264,
+  "pages_total": 264,
+  "pages_ok": 264,
+  "pages_error": 0,
+  "links_total": 44259,
+  "assets_total": 4110,
+  "assets_ok": 4110,
+  "assets_error": 0,
+  "output": {
+    "all_pages_csv": "artifacts/donor-full-pass-2026-04-23-v2/all_pages.csv",
+    "all_links_csv": "artifacts/donor-full-pass-2026-04-23-v2/all_links.csv",
+    "all_assets_csv": "artifacts/donor-full-pass-2026-04-23-v2/all_assets.csv",
+    "download_report_csv": "artifacts/donor-full-pass-2026-04-23-v2/download_report.csv"
+  }
+}

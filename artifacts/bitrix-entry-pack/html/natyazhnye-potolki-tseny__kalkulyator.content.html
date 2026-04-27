@@ -1,0 +1,2217 @@
+﻿<section class="main-content"><!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js"></script>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.1/themes/base/jquery-ui.css">
+  <style>
+:root {
+      --primary-color: #E51740;
+      --primary-light: #FFE6EB;
+      --secondary-color: #0C6BF2;
+      --dark-color: #3B3838;
+      --gray-color: #E9ECF0;
+      --light-color: #FFFFFF;
+      --border-color: #D6D6D6;
+      --text-color: #333333;
+    }
+
+    .art-sheet {
+    background: #ffffff38;
+}
+
+    * {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .black{
+color: black;
+}
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--gray-color);
+      color: var(--dark-color);
+      line-height: 1.4;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .header-row {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+.white-popup {
+    border-radius: 20px;
+}
+
+    .header-card {
+      background-color: var(--light-color);
+      border-radius: 40px;
+      padding: 40px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      flex: 1;
+    }
+
+    .header-tags {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      justify-content: center;
+    }
+
+    .tag {
+      background-color: var(--gray-color);
+      border-radius: 40px;
+      padding: 11px 25px;
+      font-size: 20px;
+      font-weight: 300;
+      color: var(--dark-color);
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .tag.active {
+      background-color: var(--primary-color);
+      color: var(--light-color);
+      font-weight: 600;
+    }
+
+    .header-title {
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .header-title span {
+      display: block;
+    text-align: left;
+    font-size: 50px;
+    line-height: 55px;
+    }
+
+    .instructions-card {
+      background-color: white;
+      color: white;
+      border-radius: 40px;
+      padding: 40px;
+      flex: 1;
+    }
+
+    .instructions-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .instruction-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 25px;
+    }
+
+    .instruction-number {
+      font-size: 20px;
+      font-weight: 700;
+      margin-right: 15px;
+      flex-shrink: 0;
+      color: #0c6bf2;
+    }
+
+    .instruction-text {
+      font-size: 20px;
+      font-weight: 400;
+      color: black;
+    }
+
+    .main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .top-row {
+      display: flex;
+      gap: 30px;
+    }
+
+    .left-column, .right-column {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .room-selection, .selected-params-container, .parameters-section {
+      background-color: var(--light-color);
+      border-radius: 40px;
+      padding: 30px 40px;
+      width: 100%;
+    }
+
+    .selected-params-container {
+      height: 100%;
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .room-buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .room-btn {
+      position: relative;
+      background-color: var(--gray-color);
+      border-radius: 40px;
+      padding: 11px 25px;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--dark-color);
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      padding-right: 45px;
+      white-space: nowrap;
+      margin-bottom: 10px;
+      flex-shrink: 0;
+    }
+
+    .room-btn.active {
+      background-color: var(--primary-color);
+      color: var(--light-color);
+      font-weight: 600;
+    }
+
+    .delete-room-btn {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+      font-size: 16px;
+      opacity: 0.7;
+      transition: opacity 0.3s;
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .delete-room-btn:hover {
+      opacity: 1;
+    }
+
+    .add-room-btn {
+      background-color: var(--primary-color);
+      color: var(--light-color);
+      font-weight: 600;
+      padding-right: 25px;
+    }
+
+    .parameters-section {
+      position: relative;
+    }
+
+    #additionalParamsSection {
+      width: 100%;
+    }
+
+    .current-room {
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      font-size: 20px;
+      background-color: var(--primary-light);
+      color: var(--primary-color);
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    #additionalParamsSection .current-room {
+      display: none;
+    }
+
+    .parameter-group {
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .parameter-label {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    .parameter-label .info-icon {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      background-color: var(--primary-color);
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 20px;
+      font-size: 14px;
+      margin-left: 8px;
+      cursor: help;
+      position: relative;
+    }
+
+    .parameter-label .info-icon:hover::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 100%;
+      margin-bottom: 10px;
+      width: 250px;
+      padding: 10px;
+      background-color: var(--dark-color);
+      color: white;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: normal;
+      z-index: 100;
+      pointer-events: none;
+    }
+
+    .input-field {
+      width: 100%;
+      height: 50px;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 0 20px;
+      font-size: 20px;
+      font-family: 'Montserrat', sans-serif;
+      transition: border-color 0.3s;
+      padding-right: 40px; /* Добавляем место для стрелки */
+    }
+
+    .input-field:focus {
+      outline: none;
+      border-color: var(--primary-color);
+    }
+
+    .dropdown-arrow {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 16px;
+    color: #E51740;
+    transition: transform 0.3s ease;
+    font-size: 30px;
+    }
+
+    .dropdown.active .dropdown-arrow {
+      transform: translateY(-50%) rotate(180deg);
+    }
+
+    .slider-container {
+      margin-top: 20px;
+      padding: 0 10px;
+    }
+
+    .slider-values {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 5px;
+    }
+
+    .slider-value {
+      font-size: 20px;
+      color: var(--dark-color);
+      opacity: 0.7;
+    }
+
+    .ui-slider {
+      position: relative;
+      height: 8px;
+      background: var(--gray-color);
+      border-radius: 4px;
+      margin-top: 20px;
+    }
+
+    .ui-slider-range.ui-corner-all.ui-widget-header.ui-slider-range-min {
+      z-index: 0;
+      background: var(--primary-color);
+      border-radius: 4px;
+      height: 100%;
+    }
+
+    .ui-slider-handle.ui-corner-all.ui-state-default {
+      z-index: 0;
+      width: 24px;
+      height: 24px;
+      background: var(--light-color);
+      border: 4px solid var(--primary-color);
+      border-radius: 50%;
+      top: -8px;
+      margin-left: -12px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: var(--light-color);
+      width: 100%;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      z-index: 100;
+      border-radius: 0 0 10px 10px;
+      max-height: 300px;
+      overflow-y: auto;
+      border: 1px solid var(--border-color);
+      border-top: none;
+  -webkit-overflow-scrolling: touch; /* Для плавной прокрутки на iOS */
+  overscroll-behavior: contain; /* Предотвращает прокрутку родительского элемента */
+    }
+/* Стили для скроллбара в выпадающем списке */
+.dropdown-content::-webkit-scrollbar {
+  width: 5px;
+}
+
+.dropdown-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.dropdown-content::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.dropdown-content::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+    .dropdown-content a {
+      color: var(--dark-color);
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border-color);
+      transition: background-color 0.2s;
+    }
+
+    .dropdown-content a:hover {
+      background-color: var(--gray-color);
+    }
+
+    .selected-params {
+      margin-top: 0;
+max-height: 1635px;
+      overflow-y: auto;
+      padding-right: 10px;
+    }
+
+    .selected-params::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .selected-params::-webkit-scrollbar-track {
+      background: var(--gray-color);
+      border-radius: 3px;
+    }
+
+    .selected-params::-webkit-scrollbar-thumb {
+      background: var(--border-color);
+      border-radius: 3px;
+    }
+
+    .room-params-item {
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 20px;
+    }
+
+    .room-params-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .room-params-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .param-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .param-label {
+      font-weight: 500;
+      color: var(--dark-color);
+      text-align: left;
+    }
+
+    .param-value {
+      font-weight: 400;
+      color: var(--text-color);
+      text-align: right;
+      margin-left: 20px;
+    }
+
+    .promo-section {
+      margin-bottom: 30px;
+    }
+
+    .section-header {
+      font-size: 40px;
+      font-weight: 700;
+      margin: 50px 0 30px;
+    }
+
+    .section-header span {
+      color: var(--primary-color);
+      display: inline-block;
+    }
+
+    .promo-cards-container {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 100%;
+    }
+
+    .promo-card {
+      background-color: var(--light-color);
+      border-radius: 20px;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid transparent;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      width: 100%;
+      box-sizing: border-box;
+      margin: 10px 0;
+    }
+
+    .promo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .promo-card.active, .promo-card.special.active {
+      border: 2px solid var(--primary-color);
+      box-shadow: 0 0 0 4px var(--primary-light);
+    }
+
+    .promo-card.special {
+      border: 1px solid var(--primary-color);
+      box-shadow: 0px 4px 8px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    .promo-number {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      font-size: 60px;
+      font-weight: 700;
+      color: var(--gray-color);
+      line-height: 1;
+      z-index: 0;
+    }
+
+    .promo-number.special {
+      color: var(--primary-light);
+    }
+
+    .promo-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .promo-description {
+      font-size: 20px;
+      margin-bottom: 25px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .promo-btn {
+      background-color: var(--gray-color);
+      border-radius: 40px;
+      padding: 11px 25px;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-color);
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 1;
+    }
+
+    .promo-btn:hover {
+      background-color: #e0e0e0;
+    }
+
+    .promo-btn.active {
+      background-color: var(--primary-color);
+      color: var(--light-color);
+      font-weight: 600;
+    }
+
+    .promo-details {
+      margin-top: 30px;
+      background-color: var(--gray-color);
+      border-radius: 10px;
+      padding: 10px 30px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+      font-size: 20px;
+    }
+
+    .total-price {
+      background-color: var(--light-color);
+      border-radius: 20px;
+      padding: 20px 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .total-label {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .total-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .discount-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 20px;
+    }
+
+    .discount-label {
+      font-weight: 500;
+      color: var(--dark-color);
+    }
+
+    .discount-value {
+      font-weight: 600;
+      color: var(--primary-color);
+    }
+
+    .installment-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 20px;
+    }
+
+    .installment-label {
+      font-weight: 500;
+      color: var(--dark-color);
+width: 128px;
+    }
+
+    .installment-value {
+      font-weight: 600;
+      color: var(--primary-color);
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      overflow: auto;
+      backdrop-filter: blur(5px);
+    }
+
+    .modal-content {
+      background-color: var(--light-color);
+      margin: 5% auto;
+      padding: 40px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 600px;
+      position: relative;
+      animation: modalopen 0.4s;
+    }
+
+    @keyframes modalopen {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+      color: var(--dark-color);
+      transition: color 0.3s;
+    }
+
+    .close:hover {
+      color: var(--primary-color);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary-color);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .modal-btn {
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      border-radius: 40px;
+      padding: 15px 30px;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+      transition: all 0.3s;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .modal-btn:hover {
+      background-color: #c01030;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    button#requestBtn.fab {
+    position: fixed;
+    bottom: 13px;
+    right: 13px;
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(192deg, #FF1818 0%, #FE1900 52.08%, #CF0100 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    z-index: 999;
+    transition: all 0.3s;
+    border: none;
+}
+.body_top button#requestBtn.fab{bottom:80px;}
+    button#requestBtn.fab:hover {
+      transform: scale(1.1);
+      background-color: #c01030;
+    }
+
+    /* Стили для блока с расчетом стоимости */
+    .rooms-cost-list {
+      margin-top: 20px;
+      background-color: var(--light-color);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .room-cost-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 18px;
+    }
+
+    .room-cost-item:last-child {
+      border-bottom: none;
+    }
+
+    .rooms-total {
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-top: 10px;
+      padding-top: 10px;
+    }
+
+    /* Медиазапросы для мобильных устройств */
+    @media (max-width: 768px) {
+
+.dropdown-content {
+    max-height: 200px; /* Уменьшаем максимальную высоту для мобильных */
+    position: fixed; /* Для правильного позиционирования на iOS */
+    width: calc(100% - 40px); /* Учитываем отступы контейнера */
+    left: 20px;
+  }
+  
+  .dropdown-content a {
+    padding: 15px 20px; /* Увеличиваем область касания */
+    font-size: 18px;
+  }
+      .main-content {
+        display: flex;
+        flex-direction: column;
+      }
+      .top-row {
+        flex-direction: column;
+      }
+    
+      .left-column, .right-column {
+        width: 100%;
+      }
+    
+      .header-row {
+        flex-direction: column;
+      }
+    
+      .header-card, .instructions-card {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+    
+      .header-title {
+        font-size: 40px;
+      }
+    
+      .header-title span {
+        font-size: 40px;
+      }
+    
+      .section-title {
+        font-size: 20px;
+        width: 20px;
+      }
+      .promo-details {
+    padding: 10px 3px;
+}
+      
+      .current-room {
+             right: 5px;
+       }
+    
+      .room-btn {
+        font-size: 16px;
+        padding: 8px 20px;
+        padding-right: 40px;
+      }
+    
+      .input-field {
+        font-size: 16px;
+        height: 40px;
+      }
+    
+      .parameter-label {
+        font-size: 16px;
+      }
+    
+      .promo-title {
+        font-size: 20px;
+      }
+    
+      .promo-description {
+        font-size: 16px;
+      }
+    
+      .promo-btn {
+        font-size: 16px;
+        padding: 8px 20px;
+      }
+    
+      .detail-row {
+        font-size: 16px;
+      }
+    
+      .total-label, .total-value {
+        font-size: 18px;
+width: 90px;
+      }
+    
+      .discount-row {
+        font-size: 16px;
+      }
+    
+      .installment-row {
+        font-size: 16px;
+      }
+    
+      .header-card, .instructions-card, 
+      .room-selection, .selected-params-container, 
+      .parameters-section, .promo-card {
+        padding: 20px;
+      }
+    
+      .header-title {
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+    
+      .header-title span {
+        font-size: 32px;
+      }
+
+    
+      .section-header {
+        font-size: 28px;
+        margin: 30px 0 20px;
+      }
+    
+      .room-buttons {
+        gap: 10px;
+      }
+    
+      .slider-container {
+        padding: 0 5px;
+      }
+    
+      .ui-slider-handle.ui-corner-all.ui-state-default {
+        width: 20px;
+        height: 20px;
+        top: -6px;
+        margin-left: -10px;
+      }
+    
+      .modal-content {
+        padding: 20px;
+        width: 95%;
+      }
+    
+      .total-price {
+        padding: 15px 20px;
+      }
+    
+          button#requestBtn.fab {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        bottom:60px;
+        right: 10px;
+    }
+.body_top button#requestBtn.fab {
+    bottom: 120px;
+}
+      .room-cost-item {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header row -->
+    <div class="header-row">
+      <!-- Calculator title -->
+      <div class="header-card">
+        <div class="header-tags">
+          <div class="tag">Просто</div>
+          <div class="tag">Удобно</div>
+          <div class="tag active">Быстро</div>
+        </div>
+        
+        <div class="header-title">
+          <span >Калькулятор</span>
+          <span> стоимости</span>
+          <span style="color: var(--primary-color);">натяжного</span>
+          <span style="color: var(--primary-color);">потолка</span>
+        </div>
+      </div>
+      
+      <!-- Instructions -->
+      <div class="instructions-card">
+        <h2 class="instructions-title">Узнайте, как пользоваться калькулятором</h2>
+        
+        <div class="instruction-item">
+          <div class="instruction-number">.01</div>
+          <p class="instruction-text">Выберите помещения кликнув «Добавить»</p>
+        </div>
+        
+        <div class="instruction-item">
+          <div class="instruction-number">.02</div>
+          <p class="instruction-text">Заполните данные по каждому помещению</p>
+        </div>
+        
+        <div class="instruction-item">
+          <div class="instruction-number">.03</div>
+          <p class="instruction-text">Заполните раздел «Дополнительные параметры» для точности расчета</p>
+        </div>
+        
+        <div class="instruction-item">
+          <div class="instruction-number">.04</div>
+          <p class="instruction-text">Выберите доступные акции</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="main-content">
+      <!-- Top row with room selection and selected params -->
+      <div class="top-row">
+        <!-- Left column - room selection and main parameters -->
+        <div class="left-column">
+          <div class="room-selection">
+            <h2 class="section-title">Выберите помещения</h2>
+            <div class="room-buttons" id="roomButtonsContainer">
+              <button class="room-btn active" id="roomBtn_1">
+                Гостиная
+                <button class="delete-room-btn" style="display: none;">×</button>
+              </button>
+              <button class="room-btn add-room-btn" id="addRoomBtn">+ добавить помещение</button>
+            </div>
+          </div>
+          
+          <!-- Middle row - main parameters -->
+          <div class="parameters-section" id="mainParamsSection">
+            <h2 class="section-title">Основные параметры</h2>
+            <div class="current-room" id="currentRoomName">Гостиная</div>
+            
+            <div class="parameter-group">
+              <label class="parameter-label">Помещение</label>
+              <div class="dropdown">
+                <input type="text" class="input-field" id="roomNameInput" value="Гостиная" readonly>
+                <span class="dropdown-arrow">↓</span>
+                <div class="dropdown-content" id="roomTypeDropdown">
+                  <a href="#" data-value="Гостиная">Гостиная</a>
+                  <a href="#" data-value="Ванна">Ванна</a>
+                  <a href="#" data-value="Спальня">Спальня</a>
+                  <a href="#" data-value="Кухня">Кухня</a>
+                  <a href="#" data-value="Коридор">Коридор</a>
+                  <a href="#" data-value="Комната">Комната</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="parameter-group">
+              <label class="parameter-label">Площадь, м²<span class="info-icon" data-tooltip="Укажите площадь помещения в квадратных метрах. Это основной параметр для расчета стоимости материала.">?</span></label>
+              <input type="number" class="input-field" id="areaInput" value="10" min="0" max="100">
+              <div class="slider-container">
+                <div id="areaSlider"></div>
+                <div class="slider-values">
+                  <span class="slider-value">0</span>
+                  <span class="slider-value">100</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="parameter-group">
+              <label class="parameter-label">Периметр, м/п<span class="info-icon" data-tooltip="Укажите периметр помещения в метрах. Этот параметр влияет на стоимость монтажа потолка по периметру.">?</span></label>
+              <input type="number" class="input-field" id="perimeterInput" value="10" min="0" max="100">
+              <div class="slider-container">
+                <div id="perimeterSlider"></div>
+                <div class="slider-values">
+                  <span class="slider-value">0</span>
+                  <span class="slider-value">100</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Bottom row - additional parameters (full width) -->
+          <div class="parameters-section" id="additionalParamsSection">
+            <h2 class="section-title">Дополнительные параметры</h2>
+            <div class="current-room" id="currentRoomName2" style="display: none;"></div>
+            
+            <div class="parameter-group">
+              <label class="parameter-label">Тип материала</label>
+              <div class="dropdown">
+                <input type="text" class="input-field" id="materialTypeInput" value="Матовый" readonly>
+                <span class="dropdown-arrow">↓</span>
+                <div class="dropdown-content" id="materialTypeDropdown">
+                  <a href="#" data-value="Матовый">Матовый</a>
+                  <a href="#" data-value="Сатиновый">Сатиновый</a>
+                  <a href="#" data-value="Глянцевый">Глянцевый</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="parameter-group">
+              <label class="parameter-label">Бренд и модель</label>
+              <div class="dropdown">
+              <input type="text" class="input-field" id="materialInput" value="MSD Classic Китай" readonly>
+              <span class="dropdown-arrow">↓</span>
+                 <div class="dropdown-content" id="materialDropdown">
+                  <a href="#" data-value="MSD Classic Китай" data-price="700">MSD Classic Китай</a>
+                  <a href="#" data-value="MSD Premium Китай" data-price="890">MSD Premium Китай</a>
+                  <a href="#" data-value="MSD Evolution Китай" data-price="1040">MSD Evolution Китай</a>
+                  <a href="#" data-value="MSD Premium Китай, цветной" data-price="950">MSD Premium Китай, цветной</a>
+                  <a href="#" data-value="BAUF Германия 205 белое" data-price="1100">BAUF Германия 205 белое</a>
+                  <a href="#" data-value="BAUF Германия 230 белое" data-price="1250">BAUF Германия 230 белое</a>
+                  <a href="#" data-value="BAUF Германия 270 белое" data-price="1350">BAUF Германия 270 белое</a>
+                  <a href="#" data-value="BAUF Германия BAUF FIRE PROOF" data-price="1400">BAUF Германия BAUF FIRE PROOF</a>
+                  <a href="#" data-value="Teqtum KM2 Германия" data-price="1540">Teqtum KM2 Германия</a>
+                  <a href="#" data-value="Teqtum Euro Германия" data-price="1440">Teqtum Euro Германия</a>
+                  <a href="#" data-value="Descor D-premium Германия (DESCOR 50)" data-price="2190">Descor D-premium Германия (DESCOR 50)</a>
+                  <a href="#" data-value="Descor D-premium Германия DESCOR Color (264 черный)" data-price="2390">Descor D-premium Германия DESCOR Color (264 черный)</a>
+                  <a href="#" data-value="Descor D-premium Германия (DESCOR 69)" data-price="2190">Descor D-premium Германия (DESCOR 69)</a>
+                  <a href="#" data-value="HEYtex (320,420,510см)" data-price="2200">HEYtex (320,420,510см)</a>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Блок для освещения в дополнительных параметрах -->
+            <div class="parameter-group">
+              <label class="parameter-label">Освещение (количество точек)<span class="info-icon" data-tooltip="Укажите количество светильников, которые будут установлены в потолке. Каждый светильник добавляет к стоимости.">?</span></label>
+              <input type="number" class="input-field" id="lightsInput" value="4" min="0" max="20">
+              <div class="slider-container">
+                <div id="lightsSlider"></div>
+                <div class="slider-values">
+                  <span class="slider-value">0</span>
+                  <span class="slider-value">20</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="parameter-group">
+              <label class="parameter-label">Вид периметра<span class="info-icon" data-tooltip="Выберите тип крепления потолка по периметру. Классический - стандартный вариант, теневой - создает эффект парения, парящий - современный вариант с подсветкой.">?</span></label>
+              <div class="dropdown">
+                <input type="text" class="input-field" id="perimeterInput2" value="Классический со вставкой" readonly>
+                <span class="dropdown-arrow">↓</span>
+                <div class="dropdown-content" id="perimeterDropdown">
+                  <a href="#" data-value="Теневой" data-price="700">Теневой</a>
+                  <a href="#" data-value="Классический со вставкой" data-price="250">Классический со вставкой</a>
+                  <a href="#" data-value="Парящий" data-price="1600">Парящий</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right column - selected params -->
+        <div class="right-column">
+          <div class="selected-params-container">
+            <h2 class="section-title">Выбранные параметры</h2>
+            <div class="selected-params" id="selectedParams">
+              <!-- Room parameters will be added here dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+       
+    <!-- Promotions section -->
+    <div class="promo-section">
+      <h2 class="section-header"><span>Выберите одну</span> акцию</h2>
+      
+      <div class="promo-cards-container">
+        <!-- Pensioner promo -->
+        <div class="promo-card" id="pensionerCard">
+          <div class="promo-number">.01</div>
+          <h3 class="promo-title">Акция «Скидка 10% пенсионерам»</h3>
+          <p class="promo-description">Предоставляем пенсионерам дополнительную скидку 10% ко всем акциям</p>
+          <button class="promo-btn" id="pensionerBtn">Пенсионерам</button>
+        </div>
+      </div>
+      
+      <div class="promo-cards-container">
+        <!-- Warranty special offer -->
+        <div class="promo-card" id="warrantyCard">
+          <div class="promo-number">.02</div>
+          <h3 class="promo-title">Акция «3 года бесплатного сервисного обслуживания»</h3>
+          <p class="promo-description">Увеличиваем срок гарантийного обслуживания до 3 лет</p>
+          <button class="promo-btn" id="warrantyBtn">Гарантия</button>
+        </div>
+      </div>
+      
+      <div class="promo-cards-container">
+        <!-- Lights special offer -->
+        <div class="promo-card" id="lightsCard">
+          <div class="promo-number">.03</div>
+          <h3 class="promo-title">Акция «Светильники в подарок»</h3>
+          <p class="promo-description">Дарим любое количество светильников для вашего заказа</p>
+          <div class="parameter-group">
+            <label class="parameter-label">Выберите количество светильников в подарок<span class="info-icon" data-tooltip="Укажите количество светильников, которые вы хотите получить бесплатно. Максимальное количество - 20.">?</span></label>
+            <input type="number" class="input-field" id="lightsInputPromo" min="0" max="20" value="0">
+            <div class="slider-container">
+              <div id="lightsSliderPromo"></div>
+              <div class="slider-values">
+                <span class="slider-value">0</span>
+                <span class="slider-value">20</span>
+              </div>
+            </div>
+          </div>
+          <button class="promo-btn" id="lightsBtn">Подарок</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Special offers section -->
+    <div class="promo-section">
+      <h2 class="section-header"><span>Выберите одно</span> специальное предложение</h2>
+      
+      <div class="promo-cards-container">
+        <!-- Installment promo -->
+        <div class="promo-card" id="installmentCard">
+          <div class="promo-number">.01</div>
+          <h3 class="promo-title">Рассрочка на 6 месяцев без переплат</h3>
+          <p class="promo-description">Разделите вашу оплату на 6 равных частей без процентов</p>
+          <button class="promo-btn" id="installmentBtn">Рассрочка</button>
+          
+          <div class="promo-details">
+            <div class="detail-row">
+              <span>Итоговая стоимость:</span>
+              <span id="totalCost">0 ₽</span>
+            </div>
+            <div class="detail-row">
+              <span>Ежемесячный платеж:</span>
+              <span id="monthlyPayment">0 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="promo-cards-container">
+        <!-- Discount promo -->
+        <div class="promo-card" id="discountCard">
+          <div class="promo-number">.02</div>
+          <h3 class="promo-title">Скидка 10% на весь заказ</h3>
+          <p class="promo-description">Чем больше площадь - тем больше выгода!</p>
+          <button class="promo-btn" id="discountBtn">Скидка</button>
+          
+          <div class="promo-details">
+            <div class="detail-row">
+              <span>Ваша выгода:</span>
+              <span id="discountAmount">0 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Room summary and total price -->
+    <div class="promo-section">
+      <h2 class="section-header"><span>Расчет стоимости</span> с установкой</h2>
+      
+      <div class="rooms-cost-list">
+        <div id="allRoomsContainer">
+          <!-- Сюда будут добавляться помещения динамически -->
+        </div>
+      </div>
+    </div>
+      
+    <!-- Total price -->
+    <div class="total-price">
+      <div class="total-row">
+        <span class="total-label">Итоговая стоимость</span>
+        <span class="total-value" id="finalTotalCost">0 ₽</span>
+      </div>
+      <div class="installment-row" id="installmentRow" style="display: none;">
+        <span class="installment-label">Ежемесячный платеж (6 мес.)</span>
+        <span class="installment-value" id="finalInstallmentValue">0 ₽</span>
+      </div>
+      <div class="discount-row" id="discountRow" style="display: none;">
+        <span class="discount-label">Итоговая скидка</span>
+        <span class="discount-value" id="finalDiscountValue">0 ₽ (0%)</span>
+      </div>
+    </div>
+      
+    <div class="button" style="margin-bottom: 20px;">
+      <a href="#call" class="call red call-btn" style="display: block; background-color: var(--primary-color); color: white; text-align: center; padding: 12px; border-radius: 30px; text-decoration: none; font-weight: 600;">Вызвать замерщика</a>
+    </div>
+  </div>
+
+  <!-- Floating action button -->
+  <button class="fab" id="requestBtn">✓</button>
+
+  <!-- Modal Window -->
+  <div id="requestModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Отправить расчет</h2>
+      <form action="https://submit-form.com/8IH9LnwtX" method="POST">
+        <input type="hidden" name="_redirect" value="https://k-potolki.ru/">
+        <input type="hidden" name="_email.to" value="serezha.nikulkin@mail.ru">
+        <input type="hidden" name="_email.subject" value="Заказ натяжного потолка">
+        
+        <div class="form-group">
+          <label for="name">Ваше имя:</label>
+          <input type="text" id="name" name="name" placeholder="Имя" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Ваш email:</label>
+          <input type="email" id="email" name="email" placeholder="Email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Данные расчета:</label>
+          <textarea id="message" name="message" placeholder="Данные расчета" required readonly></textarea>
+        </div>
+        
+        <button type="submit" class="modal-btn">
+          Отправить заявку
+        </button>
+      </form>
+    </div>
+  </div>
+  <script>
+$(document).ready(function() {
+  // Конфигурация калькулятора
+  const config = {
+    materials: {
+      "msd-classic": { name: "MSD Classic Китай", price: 700 },
+      "msd-premium": { name: "MSD Premium Китай", price: 890 },
+      "msd-evolution": { name: "MSD Evolution Китай", price: 1040 },
+      "msd-premium-color": { name: "MSD Premium Китай, цветной", price: 950 },
+      "bauf-205": { name: "BAUF Германия 205 белое", price: 1100 },
+      "bauf-230": { name: "BAUF Германия 230 белое", price: 1250 },
+      "bauf-270": { name: "BAUF Германия 270 белое", price: 1350 },
+      "bauf-fire": { name: "BAUF Германия BAUF FIRE PROOF", price: 1400 },
+      "teqtum-km2": { name: "Teqtum KM2 Германия", price: 1540 },
+      "teqtum-euro": { name: "Teqtum Euro Германия", price: 1440 },
+      "descor-d-premium": { name: "Descor D-premium Германия (DESCOR 50)", price: 2190 },
+      "descor-color": { name: "Descor D-premium Германия DESCOR Color (264 черный)", price: 2390 },
+      "descor-69": { name: "Descor D-premium Германия (DESCOR 69)", price: 2190 },
+      "heytex": { name: "HEYtex (320,420,510см)", price: 2200 }
+    },
+    roomTypes: [
+      { value: "living", name: "Гостиная" },
+      { value: "kitchen", name: "Кухня" },
+      { value: "bedroom", name: "Спальня" },
+      { value: "bathroom", name: "Санузел" },
+      { value: "hallway", name: "Коридор" },
+      { value: "room", name: "Комната" }
+    ],
+    prices: {
+      installation: 0,
+      lightPoint: 600,
+      plinth: 100,
+      perimeterTypes: {
+        classic: 250,
+        shadow: 700
+      }
+    },
+    discounts: {
+      pensioner: 0.10,
+      installmentMonths: 6
+    }
+  };
+
+  // Функция для правильного склонения слова "точка"
+  function getLightPointsText(count) {
+    count = parseInt(count) || 0;
+    const lastDigit = count % 10;
+    const lastTwoDigits = count % 100;
+    
+    if (lastTwoDigits >= 11 && lastTwoDigits <= 19) {
+      return count + ' точек';
+    }
+    
+    if (lastDigit === 1) {
+      return count + ' точка';
+    }
+    
+    if (lastDigit >= 2 && lastDigit <= 4) {
+      return count + ' точки';
+    }
+    
+    return count + ' точек';
+  }
+
+let rooms = [
+  {
+    id: 1,
+    name: "Гостиная",
+    area: 10,
+    perimeter: 10,
+    materialType: "Матовый",
+    material: "MSD Classic Китай",
+    materialPrice: config.materials["msd-classic"].price,
+    lights: 1,
+    perimeterType: "Классический со вставкой",
+    perimeterPrice: 250, // Здесь должна быть цена для классического со вставкой
+    hasInsert: false,
+    insertPrice: 0
+  }
+];
+  
+  let currentRoomId = 1;
+  let currentSelectedOffer = null;
+  let freeLightsCount = 0;
+  let isLightsPromoActive = false;
+  let touchMoved = false;
+  let touchStartTime = 0;
+
+  // Функция для обновления номеров помещений
+  function updateRoomNumbers() {
+    const nameMap = {};
+    
+    rooms.forEach(room => {
+      const baseName = room.name.split('-')[0];
+      if (!nameMap[baseName]) {
+        nameMap[baseName] = [];
+      }
+      nameMap[baseName].push(room);
+    });
+    
+    Object.keys(nameMap).forEach(baseName => {
+      if (nameMap[baseName].length > 1) {
+        nameMap[baseName].forEach((room, index) => {
+          room.name = `${baseName}-${index + 1}`;
+          const roomBtn = $(`#roomBtn_${room.id}`);
+          roomBtn.html(room.name);
+          if (rooms.length > 1 && roomBtn.find('.delete-room-btn').length === 0) {
+            roomBtn.append('<button class="delete-room-btn">×</button>');
+          }
+        });
+      } else {
+        const room = nameMap[baseName][0];
+        room.name = baseName;
+        const roomBtn = $(`#roomBtn_${room.id}`);
+        roomBtn.html(room.name);
+        if (rooms.length > 1 && roomBtn.find('.delete-room-btn').length === 0) {
+          roomBtn.append('<button class="delete-room-btn">×</button>');
+        }
+      }
+    });
+    
+    const currentRoom = getRoomById(currentRoomId);
+    if (currentRoom) {
+      $("#currentRoomName").text(currentRoom.name);
+      $("#summaryRoomName").text(currentRoom.name);
+    }
+    
+    if (rooms.length === 1) {
+      $(`#roomBtn_${rooms[0].id} .delete-room-btn`).remove();
+    }
+    
+    $('.delete-room-btn').off('click').on('click', function(e) {
+      e.stopPropagation();
+      const roomId = parseInt($(this).parent().attr('id').replace('roomBtn_', ''));
+      deleteRoom(roomId);
+    });
+  }
+  
+  function handleRoomButtonClick(roomId) {
+    $(".room-btn").removeClass("active");
+    $(`#roomBtn_${roomId}`).addClass("active");
+    switchRoom(roomId);
+  }
+
+  $("#roomBtn_1").click(function() {
+    handleRoomButtonClick(1);
+  });
+
+  // Инициализация слайдеров
+  $("#areaSlider").slider({
+    range: "min",
+    min: 0,
+    max: 100,
+    value: 40,
+    slide: function(event, ui) {
+      $("#areaInput").val(ui.value);
+      updateRoom(currentRoomId, "area", ui.value);
+      calculateCost();
+    }
+  });
+  
+  $("#perimeterSlider").slider({
+    range: "min",
+    min: 0,
+    max: 100,
+    value: 20,
+    slide: function(event, ui) {
+      $("#perimeterInput").val(ui.value);
+      updateRoom(currentRoomId, "perimeter", ui.value);
+      calculateCost();
+    }
+  });
+  
+  $("#lightsSlider").slider({
+    range: "min",
+    min: 0,
+    max: 20,
+    value: 4,
+    slide: function(event, ui) {
+      $("#lightsInput").val(ui.value);
+      updateRoom(currentRoomId, "lights", ui.value);
+      calculateCost();
+    }
+  });
+
+  $("#lightsSliderPromo").slider({
+    range: "min",
+    min: 0,
+    max: 20,
+    value: 0,
+    slide: function(event, ui) {
+      $("#lightsInputPromo").val(ui.value);
+      freeLightsCount = ui.value;
+      if (isLightsPromoActive) {
+        calculateCost();
+      }
+    }
+  });
+
+  // Обработчики изменения полей ввода
+  $("#areaInput").on("change", function() {
+    let value = parseInt($(this).val()) || 0;
+    if (value > 100) {
+      value = 100;
+      $(this).val(100);
+    }
+    value = Math.min(Math.max(value, 0), 100);
+    $("#areaSlider").slider("value", value);
+    updateRoom(currentRoomId, "area", value);
+    calculateCost();
+  });
+  
+  $("#perimeterInput").on("change", function() {
+    let value = parseInt($(this).val()) || 0;
+    if (value > 100) {
+      value = 100;
+      $(this).val(100);
+    }
+    value = Math.min(Math.max(value, 0), 100);
+    $("#perimeterSlider").slider("value", value);
+    updateRoom(currentRoomId, "perimeter", value);
+    calculateCost();
+  });
+  
+  $("#lightsInput").on("change", function() {
+    let value = parseInt($(this).val()) || 0;
+    value = Math.min(Math.max(value, 0), 20);
+    $(this).val(value);
+    $("#lightsSlider").slider("value", value);
+    updateRoom(currentRoomId, "lights", value);
+    calculateCost();
+  });
+  
+  $("#lightsInputPromo").on("change", function() {
+    let value = parseInt($(this).val()) || 0;
+    value = Math.min(Math.max(value, 0), 20);
+    $(this).val(value);
+    $("#lightsSliderPromo").slider("value", value);
+    freeLightsCount = value;
+    if (isLightsPromoActive) {
+      calculateCost();
+    }
+  });
+
+  // Улучшенная функция для работы выпадающих списков
+  function setupDropdown(dropdownId, inputId) {
+    const dropdown = $(`#${dropdownId}`);
+    const input = $(`#${inputId}`);
+    const arrow = input.siblings('.dropdown-arrow');
+    let isDropdownOpen = false;
+    let touchStartTime = 0;
+    let startY = 0;
+    let isScrolling = false;
+
+    function toggleDropdown(show) {
+      if (show === undefined) {
+        show = !isDropdownOpen;
+      }
+
+      if (show) {
+        $('.dropdown-content').not(dropdown).hide();
+        $('.dropdown').removeClass('active');
+        positionDropdown();
+        dropdown.show();
+        $(dropdown).parent().addClass('active');
+        isDropdownOpen = true;
+        
+        if ($(window).width() <= 768) {
+          $('body').addClass('dropdown-open');
+        }
+      } else {
+        dropdown.hide();
+        $(dropdown).parent().removeClass('active');
+        isDropdownOpen = false;
+        $('body').removeClass('dropdown-open');
+      }
+    }
+
+    function positionDropdown() {
+      const dropdownHeight = dropdown.outerHeight();
+      const viewportHeight = $(window).height();
+      const inputOffset = input.offset().top;
+      const inputHeight = input.outerHeight();
+      const spaceBelow = viewportHeight - inputOffset - inputHeight;
+      const maxHeight = Math.min(300, spaceBelow - 20);
+      
+      dropdown.css({
+        'max-height': maxHeight + 'px',
+        'top': '100%',
+        'bottom': 'auto',
+        'border-radius': '0 0 10px 10px',
+        'border-top': 'none',
+        'border-bottom': '1px solid var(--border-color)'
+      });
+      
+      if ($(window).width() <= 768) {
+        const inputRect = input[0].getBoundingClientRect();
+        dropdown.css({
+          'position': 'fixed',
+          'width': inputRect.width + 'px',
+          'left': inputRect.left + 'px',
+          'top': (inputRect.top + inputRect.height) + 'px',
+          'bottom': 'auto',
+          'max-height': '50vh',
+          'z-index': 1000,
+          '-webkit-overflow-scrolling': 'touch'
+        });
+      }
+    }
+
+    input.on('click', function(e) {
+      e.stopPropagation();
+      toggleDropdown();
+    });
+
+    input.on('touchstart', function(e) {
+      e.preventDefault();
+      touchStartTime = Date.now();
+      touchMoved = false;
+      startY = e.originalEvent.touches[0].clientY;
+      isScrolling = false;
+    });
+
+    input.on('touchmove', function(e) {
+      const y = e.originalEvent.touches[0].clientY;
+      if (Math.abs(y - startY) > 5) {
+        touchMoved = true;
+      }
+    });
+
+    input.on('touchend', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      
+      if (!touchMoved && (Date.now() - touchStartTime) < 300) {
+        toggleDropdown();
+      }
+    });
+
+    dropdown.on('scroll', function() {
+      isScrolling = true;
+    });
+
+    dropdown.find('a').on('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      
+      const value = $(this).data("value");
+      const price = $(this).data("price") || 0;
+      input.val(value);
+      toggleDropdown(false);
+      
+      if (inputId === "roomNameInput") {
+        updateRoom(currentRoomId, "name", value);
+        updateRoomNumbers();
+      } else if (inputId === "materialTypeInput") {
+        updateRoom(currentRoomId, "materialType", value);
+      } else if (inputId === "materialInput") {
+        updateRoom(currentRoomId, "material", value);
+        updateRoom(currentRoomId, "materialPrice", price);
+        calculateCost();
+      } else if (inputId === "perimeterInput2") {
+        updateRoom(currentRoomId, "perimeterType", value);
+        updateRoom(currentRoomId, "perimeterPrice", price);
+        calculateCost();
+      }
+    });
+
+    dropdown.find('a').on('touchstart', function(e) {
+      e.stopPropagation();
+      isScrolling = false;
+    });
+
+    dropdown.find('a').on('touchmove', function() {
+      isScrolling = true;
+    });
+
+    dropdown.find('a').on('touchend', function(e) {
+      if (!isScrolling) {
+        $(this).trigger('click');
+      }
+    });
+
+    $(document).on('click touchstart', function(e) {
+      if (!dropdown.is(e.target) && dropdown.has(e.target).length === 0 && 
+          !input.is(e.target) && input.has(e.target).length === 0) {
+        toggleDropdown(false);
+      }
+    });
+
+    $(window).on('orientationchange resize', function() {
+      toggleDropdown(false);
+    });
+  }
+
+  // Инициализация всех выпадающих списков
+  setupDropdown("roomTypeDropdown", "roomNameInput");
+  setupDropdown("materialTypeDropdown", "materialTypeInput");
+  setupDropdown("materialDropdown", "materialInput");
+  setupDropdown("perimeterDropdown", "perimeterInput2");
+  
+  // Добавление новой комнаты
+  $("#addRoomBtn").click(function() {
+    if (rooms.length >= 10) {
+      alert("Максимальное количество помещений - 10");
+      return;
+    }
+    
+    const newId = rooms.length > 0 ? Math.max(...rooms.map(r => r.id)) + 1 : 1;
+    const newRoom = {
+      id: newId,
+      name: "Комната",
+      area: 10,
+      perimeter: 10,
+      materialType: "Матовый",
+      material: "MSD Classic Китай",
+      materialPrice: config.materials["msd-classic"].price,
+      lights: 1,
+      perimeterType: "Классический",
+      perimeterPrice: config.prices.perimeterTypes.classic,
+      hasInsert: false,
+      insertPrice: 0
+    };
+    
+    rooms.push(newRoom);
+    
+    const roomBtn = $("<button>")
+      .addClass("room-btn")
+      .attr("id", `roomBtn_${newId}`)
+      .html(newRoom.name);
+      
+    roomBtn.insertBefore("#addRoomBtn");
+    
+    roomBtn.click(function() {
+      handleRoomButtonClick(newId);
+    });
+    
+    updateRoomNumbers();
+    handleRoomButtonClick(newId);
+  });
+  
+  // Удаление комнаты
+  function deleteRoom(roomId) {
+    if (rooms.length <= 1) {
+      alert("Нельзя удалить последнее помещение");
+      return;
+    }
+    
+    rooms = rooms.filter(room => room.id !== roomId);
+    $(`#roomBtn_${roomId}`).remove();
+    
+    if (currentRoomId === roomId) {
+      currentRoomId = rooms[0].id;
+      switchRoom(currentRoomId);
+    }
+    
+    updateRoomNumbers();
+    updateSelectedParams();
+    calculateCost();
+  }
+  
+  // Переключение между комнатами
+  function switchRoom(roomId) {
+    currentRoomId = roomId;
+    const room = getRoomById(roomId);
+    
+    $("#currentRoomName").text(room.name);
+    $("#summaryRoomName").text(room.name);
+    
+    $("#areaSlider").slider("value", room.area);
+    $("#perimeterSlider").slider("value", room.perimeter);
+    $("#lightsSlider").slider("value", room.lights);
+    $("#lightsSliderPromo").slider("value", freeLightsCount);
+    
+    $("#areaInput").val(room.area);
+    $("#perimeterInput").val(room.perimeter);
+    $("#lightsInput").val(room.lights);
+    $("#lightsInputPromo").val(freeLightsCount);
+    $("#roomNameInput").val(room.name);
+    $("#materialTypeInput").val(room.materialType);
+    $("#materialInput").val(room.material);
+    $("#perimeterInput2").val(room.perimeterType);
+    
+    updateSelectedParams();
+    calculateCost();
+  }
+  
+  // Обновление данных комнаты
+  function updateRoom(roomId, field, value) {
+    const room = getRoomById(roomId);
+    if (room) {
+      room[field] = value;
+      
+      if (roomId === currentRoomId) {
+        updateSelectedParams();
+        
+        if (field === "name") {
+          updateRoomNumbers();
+        }
+      }
+    }
+  }
+  
+  // Обновление отображаемых параметров
+  function updateSelectedParams() {
+    const selectedParamsContainer = $("#selectedParams");
+    selectedParamsContainer.empty();
+    
+    rooms.forEach(room => {
+      const isActive = room.id === currentRoomId;
+      const roomParams = $("<div>").addClass("room-params-item");
+      
+      const roomTitle = $("<div>").addClass("room-params-title")
+        .text(room.name + (isActive ? " (активно)" : ""));
+      
+      roomParams.append(roomTitle);
+      
+      const paramsList = [
+        { label: "площадь:", value: room.area + " м²" },
+        { label: "периметр:", value: room.perimeter + " м" },
+        { label: "тип материала:", value: room.materialType },
+        { label: "бренд и модель:", value: room.material },
+        { label: "освещение:", value: getLightPointsText(room.lights) },
+        { label: "подарочные светильники:", value: isLightsPromoActive ? freeLightsCount + " шт" : "0 шт" },
+        { label: "вид периметра:", value: room.perimeterType },
+      ];
+      
+      paramsList.forEach(param => {
+        const paramRow = $("<div>").addClass("param-row");
+        paramRow.append($("<span>").addClass("param-label").text(param.label));
+        paramRow.append($("<span>").addClass("param-value").text(param.value));
+        roomParams.append(paramRow);
+      });
+      
+      selectedParamsContainer.append(roomParams);
+    });
+  }
+  
+  // Отображение списка всех комнат с расчетами
+  function renderAllRooms() {
+    const container = $("#allRoomsContainer");
+    container.empty();
+    
+    let totalCost = 0;
+    const roomsList = $('<div class="rooms-list"></div>');
+    
+    rooms.forEach(room => {
+      const materialCost = room.area * room.materialPrice;
+      const installationCost = room.area * config.prices.installation;
+      const perimeterCost = room.perimeter * room.perimeterPrice;
+      const lightsCost = Math.max(0, room.lights - (isLightsPromoActive ? freeLightsCount : 0)) * config.prices.lightPoint;
+      const roomTotal = materialCost + installationCost + perimeterCost + lightsCost;
+      totalCost += roomTotal;
+      
+      roomsList.append(`
+        <div class="room-cost-item">
+          <span>${room.name}</span>
+          <span>${formatPrice(roomTotal)}</span>
+        </div>
+      `);
+    });
+    
+    container.append(roomsList);
+    $("#finalTotalCost").text(formatPrice(totalCost));
+  }
+  
+  // Получение комнаты по ID
+  function getRoomById(id) {
+    return rooms.find(room => room.id === id);
+  }
+  
+  // Выбор акции
+  function selectOffer(offerId) {
+    if (currentSelectedOffer === offerId) {
+      currentSelectedOffer = null;
+      $(".promo-card").removeClass("active");
+      $(".promo-btn").removeClass("active");
+      freeLightsCount = 0;
+      $("#lightsSliderPromo").slider("value", 0);
+      $("#lightsInputPromo").val(0);
+      calculateCost();
+      return;
+    }
+    
+    $(".promo-card").removeClass("active");
+    $(".promo-btn").removeClass("active");
+    
+    currentSelectedOffer = offerId;
+    $(`#${offerId}Card`).addClass("active");
+    $(`#${offerId}Btn`).addClass("active");
+    
+    if (offerId !== "lights") {
+      freeLightsCount = 0;
+      $("#lightsSliderPromo").slider("value", 0);
+      $("#lightsInputPromo").val(0);
+    }
+    
+    calculateCost();
+  }
+
+  // НОВЫЕ ОБРАБОТЧИКИ ДЛЯ АКЦИЙ
+  function initPromoHandlers() {
+    // Обработчики для карточек акций
+    $(".promo-card").each(function() {
+      const card = $(this);
+      const cardId = card.attr('id').replace('Card', '');
+      let touchStartTime = 0;
+      let touchStartY = 0;
+      let touchMoved = false;
+
+      card.on('touchstart', function(e) {
+        touchStartTime = Date.now();
+        touchStartY = e.originalEvent.touches[0].clientY;
+        touchMoved = false;
+        e.preventDefault();
+      });
+
+      card.on('touchmove', function(e) {
+        const y = e.originalEvent.touches[0].clientY;
+        if (Math.abs(y - touchStartY) > 10) {
+          touchMoved = true;
+        }
+      });
+
+      card.on('touchend', function(e) {
+        if (!touchMoved && (Date.now() - touchStartTime) < 300) {
+          if (!$(e.target).closest(".promo-btn").length && !$(e.target).is(".promo-btn")) {
+            selectOffer(cardId);
+          }
+        }
+        e.preventDefault();
+      });
+
+      card.on('click', function(e) {
+        if (!$(e.target).closest(".promo-btn").length && !$(e.target).is(".promo-btn")) {
+          selectOffer(cardId);
+        }
+      });
+    });
+
+    // Обработчики для кнопок акций
+    $(".promo-btn").each(function() {
+      const btn = $(this);
+      const btnId = btn.attr('id').replace('Btn', '');
+      let touchStartTime = 0;
+      let touchMoved = false;
+
+      btn.on('touchstart', function(e) {
+        touchStartTime = Date.now();
+        touchMoved = false;
+        e.preventDefault();
+      });
+
+      btn.on('touchmove', function() {
+        touchMoved = true;
+      });
+
+      btn.on('touchend', function(e) {
+        if (!touchMoved && (Date.now() - touchStartTime) < 300) {
+          selectOffer(btnId);
+        }
+        e.preventDefault();
+      });
+
+      btn.on('click', function(e) {
+        e.stopPropagation();
+        selectOffer(btnId);
+      });
+    });
+  }
+
+  // Инициализация обработчиков акций
+  initPromoHandlers();
+  
+  // Расчет стоимости
+  function calculateCost() {
+    let totalCost = 0;
+    let totalDiscount = 0;
+    let discountPercentage = 0;
+    
+    rooms.forEach(room => {
+      const materialCost = room.area * room.materialPrice;
+      const installationCost = room.area * config.prices.installation;
+      const perimeterCost = room.perimeter * room.perimeterPrice;
+      const lightsCost = Math.max(0, room.lights - (isLightsPromoActive ? freeLightsCount : 0)) * config.prices.lightPoint;
+      
+      const roomTotal = materialCost + installationCost + perimeterCost + lightsCost;
+      totalCost += roomTotal;
+    });
+    
+    renderAllRooms();
+    
+    if (currentSelectedOffer === "discount") {
+      totalDiscount += totalCost * config.discounts.pensioner;
+      discountPercentage = 10;
+    }
+    
+    if (currentSelectedOffer === "pensioner") {
+      totalDiscount += totalCost * config.discounts.pensioner;
+      discountPercentage = 10;
+    }
+    
+    const finalCost = totalCost - totalDiscount;
+    
+    $("#totalCost").text(formatPrice(finalCost));
+    $("#finalTotalCost").text(formatPrice(finalCost));
+    $("#discountAmount").text(formatPrice(totalDiscount));
+    
+    if (totalDiscount > 0) {
+      $("#discountRow").show();
+      $("#finalDiscountValue").text(formatPrice(totalDiscount) + ` (${discountPercentage}%)`);
+    } else {
+      $("#discountRow").hide();
+    }
+    
+    if (currentSelectedOffer === "installment") {
+      const monthlyPayment = finalCost / config.discounts.installmentMonths;
+      $("#monthlyPayment").text(formatPrice(monthlyPayment));
+      $("#finalInstallmentValue").text(formatPrice(monthlyPayment));
+      $("#installmentRow").show();
+    } else {
+      $("#monthlyPayment").text("0 ₽");
+      $("#finalInstallmentValue").text("0 ₽");
+      $("#installmentRow").hide();
+    }
+    
+    updateCalculationData();
+  }
+  
+  // Форматирование цены
+  function formatPrice(amount) {
+    return Math.round(amount).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽";
+  }
+  
+  // Обновление данных для формы
+  function updateCalculationData() {
+    const room = getRoomById(currentRoomId);
+    let data = "Расчет стоимости натяжного потолка\n\n";
+    
+    data += "Помещение: " + room.name + "\n";
+    data += "Площадь: " + room.area + " м²\n";
+    data += "Периметр: " + room.perimeter + " м\n";
+    data += "Тип материала: " + room.materialType + "\n";
+    data += "Бренд и модель: " + room.material + "\n";
+    data += "Основные светильники: " + room.lights + " шт (" + formatPrice(room.lights * 600) + ")\n";
+    data += "Подарочные светильники: " + (isLightsPromoActive ? freeLightsCount : 0) + " шт\n";
+    data += "Тип периметра: " + room.perimeterType + "\n";
+    
+    data += "Активные акции:\n";
+    if (currentSelectedOffer) {
+      if (currentSelectedOffer === "pensioner") data += "- Скидка 10% пенсионерам\n";
+      if (currentSelectedOffer === "warranty") data += "- Гарантия 3 года\n";
+      if (currentSelectedOffer === "lights") data += "- Светильники в подарок (" + freeLightsCount + " шт)\n";
+      if (currentSelectedOffer === "installment") data += "- Рассрочка на 6 месяцев\n";
+      if (currentSelectedOffer === "discount") data += "- Скидка 10% на весь заказ\n";
+    } else {
+      data += "Нет активных акций\n";
+    }
+    
+    data += "\nИтоговая стоимость: " + $("#finalTotalCost").text();
+    
+    if (currentSelectedOffer === "installment") {
+      data += "\nЕжемесячный платеж (6 мес.): " + $("#finalInstallmentValue").text();
+    }
+    
+    $("#message").val(data);
+  }
+  
+  // Мобильная оптимизация слайдеров
+  function initMobileSliders() {
+    $('.ui-slider-handle').each(function() {
+      $(this).attr('tabindex', 0);
+    });
+
+    $('.ui-slider').on('touchstart', function(event) {
+      event.preventDefault();
+      const slider = $(this);
+      const sliderOffset = slider.offset().left;
+      const sliderWidth = slider.width();
+      const min = slider.slider('option', 'min');
+      const max = slider.slider('option', 'max');
+      
+      function onTouchMove(e) {
+        const touchX = e.touches[0].clientX;
+        let percent = (touchX - sliderOffset) / sliderWidth;
+        percent = Math.max(0, Math.min(1, percent));
+        const value = Math.round(percent * (max - min) + min);
+        
+        slider.slider('value', value);
+        
+        if (slider.attr('id') === 'areaSlider') {
+          $('#areaInput').val(value);
+          updateRoom(currentRoomId, 'area', value);
+        } else if (slider.attr('id') === 'perimeterSlider') {
+          $('#perimeterInput').val(value);
+          updateRoom(currentRoomId, 'perimeter', value);
+        } else if (slider.attr('id') === 'lightsSlider') {
+          $('#lightsInput').val(value);
+          updateRoom(currentRoomId, 'lights', value);
+        } else if (slider.attr('id') === 'lightsSliderPromo') {
+          $('#lightsInputPromo').val(value);
+          freeLightsCount = value;
+        }
+        
+        calculateCost();
+      }
+      
+      function onTouchEnd() {
+        document.removeEventListener('touchmove', onTouchMove);
+        document.removeEventListener('touchend', onTouchEnd);
+      }
+      
+      document.addEventListener('touchmove', onTouchMove);
+      document.addEventListener('touchend', onTouchEnd);
+    });
+  }
+  
+  // Обработчики модального окна
+  $("#requestBtn").on('click', function() {
+    updateCalculationData();
+    $("#requestModal").show();
+    $("body").css("overflow", "hidden");
+  });
+  
+  $("#closeModal").on('click', function() {
+    $("#requestModal").hide();
+    $("body").css("overflow", "auto");
+  });
+  
+  $(window).on('click', function(event) {
+    if (event.target === document.getElementById("requestModal")) {
+      $("#requestModal").hide();
+      $("body").css("overflow", "auto");
+    }
+  });
+  
+  // Обработчик отправки формы
+  $("form").submit(function(e) {
+    e.preventDefault();
+    
+    if (!$("#name").val().trim() || !$("#email").val().trim()) {
+      alert("Пожалуйста, заполните имя и email");
+      return;
+    }
+
+    const form = $(this);
+    const formData = form.serialize();
+    
+    $.ajax({
+      url: form.attr("action"),
+      type: "POST",
+      data: formData,
+      success: function(response) {
+        alert("Заявка отправлена! Мы свяжемся с вами в ближайшее время.");
+        $("#requestModal").hide();
+        $("body").css("overflow", "auto");
+      },
+      error: function(xhr, status, error) {
+        alert("Произошла ошибка при отправке формы. Пожалуйста, попробуйте позже.");
+        console.error(error);
+      }
+    });
+  });
+
+  // Инициализация
+  handleRoomButtonClick(1);
+  calculateCost();
+  initMobileSliders();
+  
+  // Оптимизация для мобильных устройств
+  $('.room-btn, .promo-btn, .modal-btn').on('touchstart', function() {
+    $(this).addClass('touch-active');
+  }).on('touchend', function() {
+    $(this).removeClass('touch-active');
+  });
+});
+  </script>
+</body>
+</html></section>

@@ -1,0 +1,448 @@
+[
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/natyazhnoj-potolok-s-shumoizolyatsiej",
+    "bitrix_path": "/po-oformleniyu/natyazhnoj-potolok-s-shumoizolyatsiej/index.php",
+    "timestamp": "2026-04-22 21:59:34",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 40 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 71 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 241 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 168649,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 82,
+    "cleaned_size": 72203,
+    "uploaded_count": 22,
+    "title": "Натяжные потолки с шумоизоляцией"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/natyazhnoj-potolok-zvjozdnoe-nebo",
+    "bitrix_path": "/po-oformleniyu/natyazhnoj-potolok-zvjozdnoe-nebo/index.php",
+    "timestamp": "2026-04-22 22:01:24",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 52 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 69 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 239 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 189096,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 112,
+    "cleaned_size": 91083,
+    "uploaded_count": 22,
+    "title": "Натяжные потолки звездное небо"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/natyazhnye-potolki-s-fotopechatyu",
+    "bitrix_path": "/po-oformleniyu/natyazhnye-potolki-s-fotopechatyu/index.php",
+    "timestamp": "2026-04-22 22:04:13",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 81 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 69 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 239 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 209028,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 170,
+    "cleaned_size": 107141,
+    "uploaded_count": 22,
+    "title": "Натяжные потолки с фотопечатью"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/natyazhnye-potolki-so-svetovymi-liniyami",
+    "bitrix_path": "/po-oformleniyu/natyazhnye-potolki-so-svetovymi-liniyami/index.php",
+    "timestamp": "2026-04-22 22:05:47",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 45 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 63 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 246 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 178187,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 193,
+    "cleaned_size": 79807,
+    "uploaded_count": 22,
+    "title": "Натяжные потолки со световыми линиями"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/paryaschie-natyazhnye-potolki",
+    "bitrix_path": "/po-oformleniyu/paryaschie-natyazhnye-potolki/index.php",
+    "timestamp": "2026-04-22 22:06:44",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 39 images without alt text"
+      ],
+      "warnings": [
+        "DESCRIPTION_TOO_LONG: 233 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 169927,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 209,
+    "cleaned_size": 74133,
+    "uploaded_count": 22,
+    "title": "Натяжные потолки парящие"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/poluprozrachnye-natyazhnye-potolki",
+    "bitrix_path": "/po-oformleniyu/poluprozrachnye-natyazhnye-potolki/index.php",
+    "timestamp": "2026-04-22 22:08:21",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 121 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 72 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 224 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 251503,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 307,
+    "cleaned_size": 140734,
+    "uploaded_count": 22,
+    "title": "Полупрозрачные натяжные потолки"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/slot-linii",
+    "bitrix_path": "/po-oformleniyu/slot-linii/index.php",
+    "timestamp": "2026-04-22 22:09:47",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 70 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 107 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 203 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 195587,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 353,
+    "cleaned_size": 97548,
+    "uploaded_count": 22,
+    "title": "Слот линии"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/tenevye-natyazhnye-potolki",
+    "bitrix_path": "/po-oformleniyu/tenevye-natyazhnye-potolki/index.php",
+    "timestamp": "2026-04-22 22:12:21",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 56 images without alt text"
+      ],
+      "warnings": [
+        "DESCRIPTION_TOO_LONG: 233 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 184134,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 386,
+    "cleaned_size": 86159,
+    "uploaded_count": 24,
+    "title": "Теневые натяжные потолки"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/trekovaya-sistema",
+    "bitrix_path": "/po-oformleniyu/trekovaya-sistema/index.php",
+    "timestamp": "2026-04-22 22:23:07",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 42 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 73 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 219 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 164058,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 405,
+    "cleaned_size": 70656,
+    "uploaded_count": 24,
+    "title": "Трековая система"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/po-oformleniyu/tsvetnye-potolki",
+    "bitrix_path": "/po-oformleniyu/tsvetnye-potolki/index.php",
+    "timestamp": "2026-04-22 22:30:40",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 55 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 63 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 233 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 183867,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 437,
+    "cleaned_size": 87300,
+    "uploaded_count": 24,
+    "title": "Цветные натяжные потолки"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/katalog/foto",
+    "bitrix_path": "/katalog/foto/index.php",
+    "timestamp": "2026-04-22 22:31:28",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 191 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 80 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 209 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 149308,
+    "seo_score": 100,
+    "forms": 3,
+    "media_count": 620,
+    "cleaned_size": 53686,
+    "uploaded_count": 24,
+    "title": "Фотографии натяжных потолков от компании К-потолки в интерьерах"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+    "bitrix_path": "/katalog/idei-natyazhnogo-potolka/index.php",
+    "timestamp": "2026-04-22 22:33:12",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 21 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 64 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 227 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 126911,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 633,
+    "cleaned_size": 37481,
+    "uploaded_count": 24,
+    "title": "Идеи натяжного потолка — визуализация"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/katalog/nashi-raboty",
+    "bitrix_path": "/katalog/nashi-raboty/index.php",
+    "timestamp": "2026-04-22 22:33:47",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 19 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 74 chars (recommended 30-60)"
+      ],
+      "score": 100
+    },
+    "original_size": 94746,
+    "seo_score": 100,
+    "forms": 2,
+    "media_count": 644,
+    "cleaned_size": 12908,
+    "uploaded_count": 24,
+    "title": "Наши работы"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/katalog/natyazhnye-potolki-video",
+    "bitrix_path": "/katalog/natyazhnye-potolki-video/index.php",
+    "timestamp": "2026-04-22 22:34:20",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 9 images without alt text"
+      ],
+      "warnings": [
+        "DESCRIPTION_TOO_LONG: 232 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 89879,
+    "seo_score": 100,
+    "forms": 2,
+    "media_count": 644,
+    "cleaned_size": 7549,
+    "uploaded_count": 24,
+    "title": "Видео натяжных потолков"
+  },
+  {
+    "donor_url": "https://k-potolki.ru/katalog/sliv-vody",
+    "bitrix_path": "/katalog/sliv-vody/index.php",
+    "timestamp": "2026-04-22 22:34:49",
+    "steps": {
+      "download": true,
+      "media_download": true,
+      "clean": true,
+      "media_upload": true,
+      "page_upload": true
+    },
+    "success": true,
+    "seo": {
+      "critical": [
+        "MISSING_ALT: 23 images without alt text"
+      ],
+      "warnings": [
+        "TITLE_TOO_LONG: Title is 77 chars (recommended 30-60)",
+        "DESCRIPTION_TOO_LONG: 164 chars (recommended 120-160)"
+      ],
+      "score": 100
+    },
+    "original_size": 133217,
+    "seo_score": 100,
+    "forms": 4,
+    "media_count": 647,
+    "cleaned_size": 44898,
+    "uploaded_count": 27,
+    "title": "Слив воды с натяжного потолка"
+  }
+]

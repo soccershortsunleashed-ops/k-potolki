@@ -1,0 +1,254 @@
+/* reset.css */
+.myclass_ks html,.myclass_ks body,.myclass_ks div,.myclass_ks span,.myclass_ks object,.myclass_ks iframe,.myclass_ks h1,.myclass_ks h4,.myclass_ks h5,.myclass_ks h6,.myclass_ks p,.myclass_ks blockquote,.myclass_ks pre,.myclass_ks a,.myclass_ks abbr,.myclass_ks acronym,.myclass_ks address,.myclass_ks code,.myclass_ks del,.myclass_ks dfn,.myclass_ks em,.myclass_ks img,.myclass_ks q,.myclass_ks dl,.myclass_ks dt,.myclass_ks dd,.myclass_ks ol,.myclass_ks ul,.myclass_ks li,.myclass_ks form,.myclass_ks label,.myclass_ks legend,.myclass_ks table,.myclass_ks caption,.myclass_ks tbody,.myclass_ks tfoot,.myclass_ks thead,.myclass_ks tr,.myclass_ks th,.myclass_ks td{margin:0;padding:0;border:0;font-weight:inherit;font-style:inherit;font-size:100%;font-family:inherit;vertical-align:baseline;}
+.myclass_ks body {line-height:1.2em;}
+.myclass_ks html {font-family:Plumb}
+.myclass_ks table {border-collapse:collapse;border-spacing:0;}
+.myclass_ks caption,.myclass_ks th,.myclass_ks td {text-align:left;font-weight:normal;}
+.myclass_ks table,.myclass_ks td,.myclass_ks th {vertical-align:middle;}
+.myclass_ks blockquote:before,.myclass_ks blockquote:after,q:before,q:after {content:"";}
+.myclass_ks blockquote,.myclass_ks q {quotes:"" "";}
+.myclass_ks a img {border:none;}
+.myclass_ks h1, .myclass_ks h2 {margin:0;}
+.myclass_ks p {margin-bottom:15px; color:#424249;font-family: Arial;}
+.myclass_ks a {color:#009f9b; border-bottom:1px dashed #a6d1d4; text-decoration:none;}
+.myclass_ks a:hover {text-decoration:none; border:none;}
+.myclass_ks h1 {}
+.myclass_ks h2 {font-size:16px; color:#424249; margin-bottom:25px; border-bottom:1px solid #b8d6da; font-family:Plumb;}
+.myclass_ks h1 img, .myclass_ks h2 img, .myclass_ks h3 img, .myclass_ks h4 img, .myclass_ks h5 img, .myclass_ks h6 img {margin:0;}
+.myclass_ks .clear {float:none !important; clear:both; height:0 !important; width:auto !important; margin:0 !important; font-size:0;}
+ @font-face {
+    font-family: Plumb; /* Имя шрифта */
+    src: url(fonts/plumb-black.otf); /* Путь к файлу со шрифтом */
+}
+ @font-face {
+    font-family: Plumblight; /* Имя шрифта */
+    src: url(fonts/plumbcondensed-light.otf); /* Путь к файлу со шрифтом */
+}
+ @font-face {
+    font-family: Plumbsoft; /* Имя шрифта */
+    src: url(fonts/PlumbSoft-Black.otf); /* Путь к файлу со шрифтом */
+}
+ @font-face {
+    font-family: Plumblight; /* Имя шрифта */
+    src: url(fonts/plumbcondensed-light.otf); /* Путь к файлу со шрифтом */
+}
+ @font-face {
+    font-family: Plumblight; /* Имя шрифта */
+    src: url(fonts/plumbcondensed-light.otf); /* Путь к файлу со шрифтом */
+}
+ @font-face {
+    font-family: Plumblight; /* Имя шрифта */
+    src: url(fonts/plumbcondensed-light.otf); /* Путь к файлу со шрифтом */
+}
+ @font-face {
+    font-family: Plumblight; /* Имя шрифта */
+    src: url(fonts/plumbcondensed-light.otf); /* Путь к файлу со шрифтом */
+}
+   
+   
+input[type="search"] {
+ -webkit-appearance: textfield;
+ }
+html {}
+body {}
+.myclass_ks .clear {clear:both;}
+.myclass_ks .selection a {margin-right:10px; font-weight:bold;}
+.myclass_ks .wrapper { margin:0px auto;}
+.myclass_ks .colours {margin-bottom:25px;}
+.myclass_ks .colours span {width:18px; height:18px; display:inline-block; cursor:pointer; margin-left:-3px; border: 1px solid #B0A9D6;background:red;}
+.myclass_ks .colours span.n1 {background:#dbdfe8;}
+.myclass_ks .colours span.n2 {background:#d5dde8;}
+.myclass_ks .colours span.n3 {background:#b8cedb;}
+.myclass_ks .colours span.n4 {background:#c0dee6;}
+.myclass_ks .colours span.n5 {background:#85afc7;}
+.myclass_ks .colours span.n6 {background:#527fb8;}
+.myclass_ks .colours span.n7 {background:#241bac;}
+.myclass_ks .colours span.n8 {background:#6cb5e2;}
+.myclass_ks .colours span.n9 {background:#3a9bc5;}
+.myclass_ks .colours span.n10 {background:#2769ca;}
+.myclass_ks .colours span.n11 {background:#1b197c;}
+.myclass_ks .colours span.n12 {background:#1b1263;}
+.myclass_ks .colours span.n13 {background:#262a35;}
+.myclass_ks .colours span.n14 {background:#dad9e7;}
+.myclass_ks .colours span.n15 {background:#aaaeb9;}
+.myclass_ks .colours span.n16 {background:#b4a0dd;}
+.myclass_ks .colours span.n17 {background:#c9b6ee;}
+.myclass_ks .colours span.n18 {background:#a78dce;}
+.myclass_ks .colours span.n19 {background:#42297c;}
+.myclass_ks .colours span.n20 {background:#f6f8f7;}
+.myclass_ks .colours span.n21 {background:#626c6e;}
+.myclass_ks .colours span.n22 {background:#0a1010;}
+.myclass_ks .colours span.n23 {background:#98549d;}
+.myclass_ks .colours span.n24 {background:#752d6f;}
+.myclass_ks .colours span.n25 {background:#711234;}
+
+.myclass_ks .colours span.n26 {background:#eceeed;}
+.myclass_ks .colours span.n27 {background:#f1eada;}
+.myclass_ks .colours span.n28 {background:#e1ddd4;}
+.myclass_ks .colours span.n29 {background:#dbdad8;}
+.myclass_ks .colours span.n30 {background:#c7c3c2;}
+.myclass_ks .colours span.n31 {background:#c2cacd;}
+.myclass_ks .colours span.n32 {background:#a0a5a9;}
+.myclass_ks .colours span.n33 {background:#63747b;}
+.myclass_ks .colours span.n34 {background:#ebc0d4;}
+.myclass_ks .colours span.n35 {background:#db3b23;}
+.myclass_ks .colours span.n36 {background:#cd3728;}
+.myclass_ks .colours span.n37 {background:#b31925;}
+.myclass_ks .colours span.n38 {background:#921825;}
+.myclass_ks .colours span.n39 {background:#5a1122;}
+.myclass_ks .colours span.n40 {background:#d57090;}
+.myclass_ks .colours span.n41 {background:#e874bd;}
+.myclass_ks .colours span.n42 {background:#cd5b99;}
+.myclass_ks .colours span.n43 {background:#c73485;}
+.myclass_ks .colours span.n44 {background:#a32048;}
+.myclass_ks .colours span.n45 {background:#271315;}
+.myclass_ks .colours span.n46 {background:#d3a4b8;}
+.myclass_ks .colours span.n47 {background:#8a2f2c;}
+.myclass_ks .colours span.n48 {background:#9a6150;}
+.myclass_ks .colours span.n49 {background:#8a4929;}
+.myclass_ks .colours span.n50 {background:#382217;}
+                 
+.myclass_ks .colours span.n51 {background:#ece5d2;}
+.myclass_ks .colours span.n52 {background:#edc4ac;}
+.myclass_ks .colours span.n53 {background:#e9d3ad;}
+.myclass_ks .colours span.n54 {background:#d58a22;}
+.myclass_ks .colours span.n55 {background:#b47733;}
+.myclass_ks .colours span.n56 {background:#58282f;}
+.myclass_ks .colours span.n57 {background:#211618;}
+.myclass_ks .colours span.n58 {background:#ece2e0;}
+.myclass_ks .colours span.n59 {background:#efe6e6;}
+.myclass_ks .colours span.n60 {background:#eeccdd;}
+.myclass_ks .colours span.n61 {background:#dca7ad;}
+.myclass_ks .colours span.n62 {background:#ef9d88;}
+.myclass_ks .colours span.n63 {background:#bc7071;}
+.myclass_ks .colours span.n64 {background:#e97732;}
+.myclass_ks .colours span.n65 {background:#c64020;}
+.myclass_ks .colours span.n66 {background:#d53b36;}
+.myclass_ks .colours span.n67 {background:#dcb95e;}
+.myclass_ks .colours span.n68 {background:#cd8c0f;}
+.myclass_ks .colours span.n69 {background:#cf6622;}
+.myclass_ks .colours span.n70 {background:#f6f3d4;}
+.myclass_ks .colours span.n71 {background:#f6f098;}
+.myclass_ks .colours span.n72 {background:#eeec36;}
+.myclass_ks .colours span.n73 {background:#f6f161;}
+.myclass_ks .colours span.n74 {background:#f5e344;}
+.myclass_ks .colours span.n75 {background:#f4c223;}
+                 
+.myclass_ks .colours span.n76 {background:#ececea;}
+.myclass_ks .colours span.n77 {background:#eef2eb;}
+.myclass_ks .colours span.n78 {background:#5db27d;}
+.myclass_ks .colours span.n79 {background:#97d36e;}
+.myclass_ks .colours span.n80 {background:#44bd54;}
+.myclass_ks .colours span.n81 {background:#18a054;}
+.myclass_ks .colours span.n82 {background:#329e7a;}
+.myclass_ks .colours span.n83 {background:#1f6f5b;}
+.myclass_ks .colours span.n84 {background:#22534e;}
+.myclass_ks .colours span.n85 {background:#243b31;}
+.myclass_ks .colours span.n86 {background:#88ddeb;}
+.myclass_ks .colours span.n87 {background:#48afbf;}
+.myclass_ks .colours span.n88 {background:#288d95;}
+.myclass_ks .colours span.n89 {background:#d2c9ab;}
+.myclass_ks .colours span.n90 {background:#ccd1ac;}
+.myclass_ks .colours span.n100 {background:#a6ae41;}
+.myclass_ks .colours span.n101 {background:#93b190;}
+.myclass_ks .colours span.n102 {background:#5e6934;}
+.myclass_ks .colours span.n103 {background:#e0eaeb;}
+.myclass_ks .colours span.n104 {background:#d4e4e3;}
+.myclass_ks .colours span.n105 {background:#bcd9e4;}
+.myclass_ks .colours span.n106 {background:#a0b9ba;}
+.myclass_ks .colours span.n107 {background:#3a97b7;}
+.myclass_ks .colours span.n108 {background:#2e515e;}
+
+.myclass_ks .colours span.n109 {background:#d2b6ac;}
+.myclass_ks .colours span.n110 {background:#ee9faa;}
+.myclass_ks .colours span.n111 {background:#dda880;}
+.myclass_ks .colours span.n112 {background:#dda584;}
+.myclass_ks .colours span.n113 {background:#a5c8db;}
+.myclass_ks .colours span.n114 {background:#adcedf;}
+.myclass_ks .colours span.n115 {background:#c5dfe0;}
+.myclass_ks .colours span.n116 {background:#c5dfde;}
+.myclass_ks .colours span.n117 {background:#f4e3d3;}
+.myclass_ks .colours span.n118 {background:#f3e2d2;}
+.myclass_ks .colours span.n119 {background:#eae5c5;}
+.myclass_ks .colours span.n120 {background:#e6e6c4;}
+
+.myclass_ks .colours span.n121 {background:#f7e9c6;}
+.myclass_ks .colours span.n122 {background:#f6e8c5;}
+.myclass_ks .colours span.n123 {background:#1b1263;}
+.myclass_ks .colours span.n124 {background:#b4a0dd;}
+.myclass_ks .colours span.n125 {background:#626c6e;}
+.myclass_ks .colours span.n126 {background:#0a1010;}
+.myclass_ks .colours span.n127 {background:#752d6f;}
+.myclass_ks .colours span.n128 {background:#711234;}
+.myclass_ks .colours span.n129 {background:#e874bd;}
+.myclass_ks .colours span.n130 {background:#382217;}
+.myclass_ks .colours span.n131 {background:#44bd54;}
+.myclass_ks .colours span.n132 {background:#a6ae41;}
+
+
+.myclass_ks input {width:84px; height:24px; border:1px solid #9e9e9e; margin:0 10px 8px 0;}
+.myclass_ks input[type="submit"] {background:#009f9b; color:#fff; width:234px; line-height:44px; height:44px; cursor:pointer; font-weight:bold; font-size:16px; border:none; border-bottom:2px solid #b1b1b6; border-radius:3px;}
+.myclass_ks label {color:#424249; font-size:12px; display:inline-block;font-family: Arial;}
+.myclass_ks .images span {width: 80px;
+    height: 67px;display:inline-block; position:relative; cursor:pointer;border: 4px solid #E6E5E5; border-radius:14%; background:red;}
+.myclass_ks .images span.n1 {background:url('https://k-potolki.ru/wp-content/uploads/2018/09/sky.png') no-repeat;}
+.myclass_ks .images div {width: 90px;font-family: Arial;
+    margin-right: -120px;
+    left: 10px;
+    top: -31px;
+    position: absolute;
+    font-weight: bold;
+    font-size: 21px;}
+
+.myclass_ks .main-image {background:url('https://k-potolki.ru/wp-content/uploads/2018/09/main.png') no-repeat; width:673px; height:477px; margin:10px 0 20px;}
+
+.myclass_ks .params span {color: #88888C;font-size: 13px;font-family: Arial;}
+.myclass_ks .params .left { float:left;}
+.myclass_ks .params .right {float:right;}
+
+.myclass_ks .sub {padding-top:20px;}
+.myclass_ks .sub p {font-size:12px;font-family: Arial;}
+.myclass_ks .sub .price1 {color:#009f9b; font-size:32px; font-weight:bold; background:url('https://k-potolki.ru/wp-content/uploads/2018/09/rub.png') no-repeat bottom right; padding-right:18px; display:inline-block;}
+.myclass_ks .sub .notice {font-size:14px; color:#6f6f76; margin:12px 0;}
+
+
+.myclass_ks .main-images-0 div {background-size:100% !important;}
+.myclass_ks .main-images-0 { background:url(https://k-potolki.ru/wp-content/uploads/2018/09/main.jpg) 0 0 no-repeat; width:100%; height:460px; background-size:100%; position:relative;  overflow: hidden;}
+.myclass_ks .ceiling .shadow { background: url(https://k-potolki.ru/wp-content/uploads/2018/09/ceiling.png) 0 0 no-repeat;height:100px; position:absolute; top:0; width:100%; z-index:10;}
+.myclass_ks .ceiling {position: absolute;z-index: 30; width:100%; height:100px;}
+.myclass_ks .ceiling .color-bg {height:100px;position:absolute; top:0; width:100%;z-index:5;}
+.myclass_ks .ceiling .image-bg {height:100px;position:absolute; top:0; width:100%;z-index:10; background:url(https://k-potolki.ru/wp-content/uploads/2018/09/sky-bg.png) 0 0 no-repeat;}
+
+.myclass_ks .walls .shadow { background: url(https://k-potolki.ru/wp-content/uploads/2018/09/walls.png) 0 0 no-repeat;  height: 100%; position:absolute; top:0; width:100%; z-index:10;}
+.myclass_ks .walls .color-bg { background:#E3DED1;  height: 100%;position:absolute; top:0; width:100%;z-index:5;}
+
+.myclass_ks .flooring { position:absolute; bottom:0; height:230px; width:100%;}
+.myclass_ks .flooring .shadow { background: url(https://k-potolki.ru/wp-content/uploads/2018/09/flooring.png) 0 bottom no-repeat;  height: 100%; position:absolute; bottom:0; width:100%; z-index:9;}
+.myclass_ks .flooring .color-bg {height:180px;position:absolute; bottom:0; width:100%;z-index:5;}
+
+.myclass_ks .glose-bg {height:100px;position:absolute; top:0; width:100%;z-index:10; background:url(https://k-potolki.ru/wp-content/uploads/2018/09/gloss.png) 0 0 no-repeat;}
+.myclass_ks .matte-bg {height:100px;position:absolute; top:0; width:100%;z-index:10; background:url(https://k-potolki.ru/wp-content/uploads/2018/09/matte.png) 0 0 no-repeat;}
+.myclass_ks .satin-bg {height:100px;position:absolute; top:0; width:100%;z-index:10; background:url(https://k-potolki.ru/wp-content/uploads/2018/09/satin.png) 0 0 no-repeat;}
+
+.myclass_ks .selection a.active {color:#000000; border-bottom:0;}
+.myclass_ks .main-images-0 { margin:10px 0;}
+
+.myclass_ks .colours span.active{
+    border-color: rgb(115, 112, 112);
+}
+
+@media screen and (max-width: 768px) {
+.myclass_ks {
+    overflow-x: visible;
+}
+.myclass_ks .wrapper {
+    overflow: hidden;
+}
+.myclass_ks .main-images-0 {
+    overflow-x: scroll;
+}
+}
+
+.myclass_ks .main-images-0 {
+    width: 678px;
+}

@@ -1,0 +1,4 @@
+old_url,new_url,target_path,section,priority,template,source_html_exists
+https://k-potolki.ru/karta-sajta,https://k-potolki.intecwork1.ru/karta-sajta,/karta-sajta/index.php,karta-sajta,P3,tpl-content-page-v1,yes
+https://k-potolki.ru/privacy-policy,https://k-potolki.intecwork1.ru/privacy-policy,/privacy-policy/index.php,privacy-policy,P3,tpl-policy-v1,yes
+https://k-potolki.ru/sertifikaty-kachestva,https://k-potolki.intecwork1.ru/sertifikaty-kachestva,/sertifikaty-kachestva/index.php,sertifikaty-kachestva,P3,tpl-certificates-v1,yes

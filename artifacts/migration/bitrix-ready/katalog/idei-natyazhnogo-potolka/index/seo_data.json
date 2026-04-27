@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "title": "Идеи для натяжных потолков вашего помещения в Москве | К-Потолки",
+    "description": "Ищите идеи для вашего нового натяжного потолка? У нас вы найдете множество фото потолков и примеров работ, смотрите варианты готовых решений. Осуществляем установку в Москве. Звоните и мы поможем с выбором и оформлением заказа!",
+    "keywords": "",
+    "author": "",
+    "open_graph": {
+      "og:image": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+      "og:site_name": "К-Потолки",
+      "og:type": "article",
+      "og:url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "og:title": "Идеи натяжного потолка — визуализация в Москве",
+      "og:description": "Ищите идеи для вашего нового натяжного потолка? У нас вы найдете множество фото потолков и примеров работ, смотрите варианты готовых решений.",
+      "og:updated_time": "2025-09-02T16:04:26+03:00"
+    },
+    "twitter": {
+      "twitter:card": "summary",
+      "twitter:url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "twitter:title": "Идеи натяжного потолка — визуализация в Москве",
+      "twitter:description": "Ищите идеи для вашего нового натяжного потолка? У нас вы найдете множество фото потолков и примеров работ, смотрите варианты готовых решений."
+    },
+    "robots": "follow, index",
+    "googlebot": "",
+    "viewport": "width=device-width, initial-scale=1",
+    "charset": "utf-8"
+  },
+  "structured_data": [
+    {
+      "type": "json-ld",
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "url": "https://k-potolki.ru/",
+        "name": "К-Потолки",
+        "image": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+        "logo": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "г. Москва, ул. Амурская, дом 15 корп. 1, офис 25",
+          "addressLocality": "Москва",
+          "addressRegion": "Московская область"
+        },
+        "telephone": "+7 (495) 966-38-84",
+        "email": "info@k-potolki.ru"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/BreadcrumbList",
+      "properties": {
+        "itemListElement": "Идеи натяжного потолка — визуализация",
+        "item": "Главная",
+        "name": "Идеи натяжного потолка — визуализация",
+        "position": "2"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/ListItem",
+      "properties": {
+        "item": "Главная",
+        "name": "Главная",
+        "position": "1"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/ListItem",
+      "properties": {
+        "name": "Идеи натяжного потолка — визуализация",
+        "position": "2"
+      }
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Идеи натяжного потолка — визуализация",
+      "class": [],
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Готовые решения",
+      "class": [],
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Заказать бесплатный замер",
+      "class": [
+        "rtecenter"
+      ],
+      "id": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "anchor": "Москва",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "city_item",
+        "current"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "anchor": "Москва",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "city_item",
+        "current"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "anchor": "Готовые решения",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "active-trail",
+        "active"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "anchor": "Готовые решения",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "active-trail",
+        "active"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+      "anchor": "Готовые решения",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://top-fwz1.mail.ru/counter?id=3618279;js=na",
+      "alt": "Top.Mail.Ru",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/htime.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/hmail.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/all/themes/alma/logo.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Whatsapp.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Telegram.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Whatsapp.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Telegram.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/kuhnya.jpg?itok=kJMbTVx9",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4032",
+      "height": "3024",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/vanna.jpg?itok=WYSYVpox",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "1632",
+      "height": "1224",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/gostinaya.jpg?itok=XqMzTWJw",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4032",
+      "height": "3024",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/korridor_2.jpg?itok=nv_1YDPn",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4032",
+      "height": "3024",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/spalnya.jpg?itok=FjTk2rwm",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4032",
+      "height": "3024",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/detskaya.jpg?itok=05wywNxf",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "3696",
+      "height": "2448",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/basseyn.jpg?itok=L13kUQoz",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "600",
+      "height": "450",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/ofis.jpg?itok=cGemjCNB",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4624",
+      "height": "3472",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/natyazhnye_potolki_v_kvartiru.jpg?itok=Db6FVzgh",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4032",
+      "height": "3024",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/natyazhnye_potolki_v_zagorodnyy_dom.jpg?itok=xy9G9KjT",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "1280",
+      "height": "720",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/natyazhnye_potolki_v_zal.jpg?itok=K1SKOr3_",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "4032",
+      "height": "3024",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/gotovye_reshenia/public/derevyannyy_dom_novaya_1.jpg?itok=P4BVhei0",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "1280",
+      "height": "960",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/all/themes/alma/logo.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Cash.png",
+      "alt": "Любая форма оплаты | Оплата наличными",
+      "title": "Оплата наличными",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Card.png",
+      "alt": "Любая форма оплаты | Банковский перевод",
+      "title": "Банковский перевод",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Beznal.png",
+      "alt": "Любая форма оплаты | Безналичный расчет",
+      "title": "Безналичный расчет",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Yandex-Money.png",
+      "alt": "Любая форма оплаты | Оплата по терминалу",
+      "title": "Оплата по терминалу",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Qiwi.png",
+      "alt": "Любая форма оплаты | Яндекс деньги",
+      "title": "Яндекс деньги",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://mc.yandex.ru/watch/35047480",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://top-fwz1.mail.ru/counter?id=2923980;js=na",
+      "alt": "Top.Mail.Ru",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    }
+  ],
+  "canonical": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+  "robots": "follow, index",
+  "hreflang": [],
+  "url": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+  "breadcrumbs": [
+    {
+      "position": 1,
+      "name": "",
+      "url": ""
+    },
+    {
+      "position": 2,
+      "name": "",
+      "url": ""
+    }
+  ],
+  "validation": {
+    "critical": [
+      "MISSING_ALT: 21 images without alt text"
+    ],
+    "warnings": [
+      "TITLE_TOO_LONG: Title is 64 chars (recommended 30-60)",
+      "DESCRIPTION_TOO_LONG: 227 chars (recommended 120-160)"
+    ],
+    "score": 100
+  },
+  "bitrix_fields": {
+    "TITLE": "Идеи для натяжных потолков вашего помещения в Москве | К-Потолки",
+    "DESCRIPTION": "Ищите идеи для вашего нового натяжного потолка? У нас вы найдете множество фото потолков и примеров работ, смотрите варианты готовых решений. Осуществляем установку в Москве. Звоните и мы поможем с выбором и оформлением заказа!",
+    "KEYWORDS": "",
+    "PAGE_TITLE": "Идеи для натяжных потолков вашего помещения в Москве | К-Потолки",
+    "NAV_CHAIN": " > ",
+    "OG_TITLE": "Идеи натяжного потолка — визуализация в Москве",
+    "OG_DESCRIPTION": "Ищите идеи для вашего нового натяжного потолка? У нас вы найдете множество фото потолков и примеров работ, смотрите варианты готовых решений.",
+    "OG_IMAGE": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+    "CANONICAL_URL": "https://k-potolki.ru/katalog/idei-natyazhnogo-potolka",
+    "ROBOTS": "follow, index",
+    "SCHEMA_ORG_JSON": "[\n  {\n    \"type\": \"json-ld\",\n    \"data\": {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Organization\",\n      \"url\": \"https://k-potolki.ru/\",\n      \"name\": \"К-Потолки\",\n      \"image\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"logo\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"г. Москва, ул. Амурская, дом 15 корп. 1, офис 25\",\n        \"addressLocality\": \"Москва\",\n        \"addressRegion\": \"Московская область\"\n      },\n      \"telephone\": \"+7 (495) 966-38-84\",\n      \"email\": \"info@k-potolki.ru\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/BreadcrumbList\",\n    \"properties\": {\n      \"itemListElement\": \"Идеи натяжного потолка — визуализация\",\n      \"item\": \"Главная\",\n      \"name\": \"Идеи натяжного потолка — визуализация\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"name\": \"Идеи натяжного потолка — визуализация\",\n      \"position\": \"2\"\n    }\n  }\n]"
+  }
+}

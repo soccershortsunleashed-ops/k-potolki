@@ -1,0 +1,662 @@
+{
+  "meta": {
+    "title": "Примеры наших работ по натяжным потолкам, фото и цены в Москве | К-Потолки",
+    "description": "Примеры установленных натяжных потолков компанией К-потолки в Москве с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!",
+    "keywords": "",
+    "author": "",
+    "open_graph": {
+      "og:image": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+      "og:site_name": "К-Потолки",
+      "og:type": "article",
+      "og:url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "og:title": "Наши работы в Москве",
+      "og:description": "Примеры установленных натяжных потолков компанией \"К-потолки\" с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!"
+    },
+    "twitter": {
+      "twitter:card": "summary",
+      "twitter:url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "twitter:title": "Наши работы в Москве",
+      "twitter:description": "Примеры установленных натяжных потолков компанией \"К-потолки\" с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!"
+    },
+    "robots": "follow, index",
+    "googlebot": "",
+    "viewport": "width=device-width, initial-scale=1",
+    "charset": "utf-8"
+  },
+  "structured_data": [
+    {
+      "type": "json-ld",
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "url": "https://k-potolki.ru/",
+        "name": "К-Потолки",
+        "image": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+        "logo": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "г. Москва, ул. Амурская, дом 15 корп. 1, офис 25",
+          "addressLocality": "Москва",
+          "addressRegion": "Московская область"
+        },
+        "telephone": "+7 (495) 966-38-84",
+        "email": "info@k-potolki.ru"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/BreadcrumbList",
+      "properties": {
+        "itemListElement": "Наши работы",
+        "item": "Главная",
+        "name": "Наши работы",
+        "position": "2"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/ListItem",
+      "properties": {
+        "item": "Главная",
+        "name": "Главная",
+        "position": "1"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/ListItem",
+      "properties": {
+        "name": "Наши работы",
+        "position": "2"
+      }
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Наши работы",
+      "class": [],
+      "id": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "anchor": "Москва",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "city_item",
+        "current"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "anchor": "Москва",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "city_item",
+        "current"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "anchor": "Наши работы",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "active-trail",
+        "active"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "anchor": "Наши работы",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "active-trail",
+        "active"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/dizayn-gostinoy-komnaty",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/dizayn-gostinoy-komnaty",
+      "anchor": "Дизайн гостиной комнаты",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/koridor-s-trekovymi-svetilnikami",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/koridor-s-trekovymi-svetilnikami",
+      "anchor": "Коридор с трековыми светильниками",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/sovremennyy-dizayn-spalnoy-komnaty",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/sovremennyy-dizayn-spalnoy-komnaty",
+      "anchor": "Современный дизайн спальной комнаты",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/kuhnya-s-tochechnymi-svetilnikami-i-lyustroy",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/kuhnya-s-tochechnymi-svetilnikami-i-lyustroy",
+      "anchor": "Кухня с точечными светильниками и люстрой",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/vstraivaemye-karnizy-dlya-natyazhnyh-potolkov",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/vstraivaemye-karnizy-dlya-natyazhnyh-potolkov",
+      "anchor": "Встраиваемые карнизы для натяжных потолков",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/dvukhurovnevyj-potolok-v-gostinnoj",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/dvukhurovnevyj-potolok-v-gostinnoj",
+      "anchor": "Двухуровневый потолок в гостиной",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/glyantsevyj-potolok-v-vannoj-s-babochkoj",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/glyantsevyj-potolok-v-vannoj-s-babochkoj",
+      "anchor": "Натяжные потолки бабочки фотопечать",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/natyazhnoj-potolok-v-bassejne",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/natyazhnoj-potolok-v-bassejne",
+      "anchor": "Потолок в бассейне",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/neobychnyj-potolok-dlya-bilyardnoj",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/neobychnyj-potolok-dlya-bilyardnoj",
+      "anchor": "Натяжной потолок для бильярдной",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/khotite-uvidit-kak-vyglyadel-do",
+      "anchor": "",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty/khotite-uvidit-kak-vyglyadel-do",
+      "anchor": "Вид до и после установки натяжного потолка.",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty?page=1",
+      "anchor": "2",
+      "title": "На страницу номер 2",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty?page=2",
+      "anchor": "3",
+      "title": "На страницу номер 3",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty?page=3",
+      "anchor": "4",
+      "title": "На страницу номер 4",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty?page=4",
+      "anchor": "последняя »",
+      "title": "На последнюю страницу",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/nashi-raboty",
+      "anchor": "Наши работы",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://top-fwz1.mail.ru/counter?id=3618279;js=na",
+      "alt": "Top.Mail.Ru",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/htime.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/hmail.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/all/themes/alma/logo.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Whatsapp.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Telegram.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Whatsapp.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Telegram.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/hall-1.jpg?itok=IPAz-wHP",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/lobby-1.jpg?itok=mG4k6Szc",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/room-1.jpg?itok=IYXV_h5u",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/kitchen-1.jpg?itok=2bBGpdzi",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/5_3.jpg?itok=RAfNf2iQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/shokolad-2.jpg?itok=7nib7YOg",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/7_1.jpg?itok=gLEnd1-A",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/bath2.jpg?itok=aRs94erl",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/6_result.jpg?itok=TNwWzCgi",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/ourworks/public/2_result.jpg?itok=IzMLDeoy",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "227",
+      "height": "150",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/all/themes/alma/logo.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Cash.png",
+      "alt": "Любая форма оплаты | Оплата наличными",
+      "title": "Оплата наличными",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Card.png",
+      "alt": "Любая форма оплаты | Банковский перевод",
+      "title": "Банковский перевод",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Beznal.png",
+      "alt": "Любая форма оплаты | Безналичный расчет",
+      "title": "Безналичный расчет",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Yandex-Money.png",
+      "alt": "Любая форма оплаты | Оплата по терминалу",
+      "title": "Оплата по терминалу",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Qiwi.png",
+      "alt": "Любая форма оплаты | Яндекс деньги",
+      "title": "Яндекс деньги",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://mc.yandex.ru/watch/35047480",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://top-fwz1.mail.ru/counter?id=2923980;js=na",
+      "alt": "Top.Mail.Ru",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    }
+  ],
+  "canonical": "https://k-potolki.ru/katalog/nashi-raboty",
+  "robots": "follow, index",
+  "hreflang": [],
+  "url": "https://k-potolki.ru/katalog/nashi-raboty",
+  "breadcrumbs": [
+    {
+      "position": 1,
+      "name": "",
+      "url": ""
+    },
+    {
+      "position": 2,
+      "name": "",
+      "url": ""
+    }
+  ],
+  "validation": {
+    "critical": [
+      "MISSING_ALT: 19 images without alt text"
+    ],
+    "warnings": [
+      "TITLE_TOO_LONG: Title is 74 chars (recommended 30-60)"
+    ],
+    "score": 100
+  },
+  "bitrix_fields": {
+    "TITLE": "Примеры наших работ по натяжным потолкам, фото и цены в Москве | К-Потолки",
+    "DESCRIPTION": "Примеры установленных натяжных потолков компанией К-потолки в Москве с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!",
+    "KEYWORDS": "",
+    "PAGE_TITLE": "Примеры наших работ по натяжным потолкам, фото и цены в Москве | К-Потолки",
+    "NAV_CHAIN": " > ",
+    "OG_TITLE": "Наши работы в Москве",
+    "OG_DESCRIPTION": "Примеры установленных натяжных потолков компанией \"К-потолки\" с фотографиями, описанием и ценами. Выбери понравившейся вариант и мы его реализуем!",
+    "OG_IMAGE": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+    "CANONICAL_URL": "https://k-potolki.ru/katalog/nashi-raboty",
+    "ROBOTS": "follow, index",
+    "SCHEMA_ORG_JSON": "[\n  {\n    \"type\": \"json-ld\",\n    \"data\": {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Organization\",\n      \"url\": \"https://k-potolki.ru/\",\n      \"name\": \"К-Потолки\",\n      \"image\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"logo\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"г. Москва, ул. Амурская, дом 15 корп. 1, офис 25\",\n        \"addressLocality\": \"Москва\",\n        \"addressRegion\": \"Московская область\"\n      },\n      \"telephone\": \"+7 (495) 966-38-84\",\n      \"email\": \"info@k-potolki.ru\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/BreadcrumbList\",\n    \"properties\": {\n      \"itemListElement\": \"Наши работы\",\n      \"item\": \"Главная\",\n      \"name\": \"Наши работы\",\n      \"position\": \"2\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"name\": \"Наши работы\",\n      \"position\": \"2\"\n    }\n  }\n]"
+  }
+}

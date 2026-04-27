@@ -1,0 +1,2351 @@
+{
+  "meta": {
+    "title": "Натяжные потолки - фото кухни, зала и спальни, каталог фото в Москве | К-Потолки",
+    "description": "Каталог натяжных потолков, фото для кухни, зала, спальни. Двухуровневые глянцевые с подсветкой в интерьере и для гостинной! Осуществляем установку в Москве. Звоните и мы поможем с выбором и оформлением заказа!",
+    "keywords": "",
+    "author": "",
+    "open_graph": {
+      "og:image": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+      "og:site_name": "К-Потолки",
+      "og:type": "article",
+      "og:url": "https://k-potolki.ru/katalog/foto",
+      "og:title": "Натяжные потолки - фото кухни, зала и спальни, каталог фото",
+      "og:description": "Каталог натяжных потолков, фото для кухни, зала, спальни. Двухуровневые глянцевые с подсветкой в интерьере и для гостинной!",
+      "og:updated_time": "2025-09-04T00:57:14+03:00"
+    },
+    "twitter": {
+      "twitter:card": "summary",
+      "twitter:url": "https://k-potolki.ru/katalog/foto",
+      "twitter:title": "Фотографии натяжных потолков от компании К-потолки вnbspинтерьерах",
+      "twitter:description": "Каталог натяжных потолков, фото для кухни, зала, спальни. Двухуровневые глянцевые с подсветкой в интерьере и для гостинной!"
+    },
+    "robots": "follow, index",
+    "googlebot": "",
+    "viewport": "width=device-width, initial-scale=1",
+    "charset": "utf-8"
+  },
+  "structured_data": [
+    {
+      "type": "json-ld",
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "url": "https://k-potolki.ru/",
+        "name": "К-Потолки",
+        "image": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+        "logo": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "г. Москва, ул. Амурская, дом 15 корп. 1, офис 25",
+          "addressLocality": "Москва",
+          "addressRegion": "Московская область"
+        },
+        "telephone": "+7 (495) 966-38-84",
+        "email": "info@k-potolki.ru"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/BreadcrumbList",
+      "properties": {
+        "itemListElement": "Главная",
+        "item": "Главная",
+        "name": "Главная",
+        "position": "1"
+      }
+    },
+    {
+      "type": "microdata",
+      "itemtype": "http://schema.org/ListItem",
+      "properties": {
+        "item": "Главная",
+        "name": "Главная",
+        "position": "1"
+      }
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Фотографии натяжных потолков от компании К-потолки в интерьерах",
+      "class": [],
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Заказать бесплатный замер",
+      "class": [
+        "rtecenter"
+      ],
+      "id": ""
+    }
+  ],
+  "internal_links": [
+    {
+      "url": "https://k-potolki.ru/katalog/foto",
+      "anchor": "Москва",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "city_item",
+        "current"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/foto",
+      "anchor": "Москва",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "city_item",
+        "current"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/foto",
+      "anchor": "Фото",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "active-trail",
+        "active"
+      ]
+    },
+    {
+      "url": "https://k-potolki.ru/katalog/foto",
+      "anchor": "Фото",
+      "title": "",
+      "rel": [],
+      "nofollow": false,
+      "class": [
+        "active-trail",
+        "active"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://top-fwz1.mail.ru/counter?id=3618279;js=na",
+      "alt": "Top.Mail.Ru",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/htime.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/hmail.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/all/themes/alma/logo.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Whatsapp.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Telegram.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Whatsapp.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "/sites/default/files/images/Telegram.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": [
+        "mess"
+      ]
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-17.jpg?itok=vCKs4dP0",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-16.jpg?itok=zPJJ3xfw",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-16_2.jpg?itok=K166ORP9",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-15.jpg?itok=jrqo16eu",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-14.jpg?itok=Nnm0fk1v",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-14_2.jpg?itok=8fBE-MMH",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-13.jpg?itok=Ut1N5AKX",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-12.jpg?itok=YiJcb6__",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-11.jpg?itok=GQHvA-PI",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-11_2.jpg?itok=tNuhQf81",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-10.jpg?itok=I1xO_iD-",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-10_2.jpg?itok=94PHgvQg",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-09.jpg?itok=Zrt-GPmt",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-09_2.jpg?itok=c6y-oD2l",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-08.jpg?itok=KejFGATE",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-08_2.jpg?itok=RbVVvBbd",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-07.jpg?itok=82WkwVj6",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-07_2.jpg?itok=wuW7yVl5",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-06.jpg?itok=H6sQlcd7",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-06_2.jpg?itok=2W50BI69",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-05.jpg?itok=S-O5_gBH",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-05_2.jpg?itok=PsQjkQ8G",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-04.jpg?itok=uHZsVp4Q",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-04_2.jpg?itok=UUoKM4Dn",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-03.jpg?itok=PZw0AYig",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-03_2.jpg?itok=Xm8xW3Zb",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-02.jpg?itok=zjmmRYwS",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-02_2.jpg?itok=WquH3K6H",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-01.jpg?itok=eu0zphnO",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-01_2.jpg?itok=qrJSqnRi",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-00.jpg?itok=zT08vbvK",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-52-00_2.jpg?itok=o4FBSyUR",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-51-59.jpg?itok=3GJT2ptj",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-51-59_3.jpg?itok=-s8kDa13",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-51-59_2.jpg?itok=fxUaqNAv",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1/photo_2024-11-11_14-51-58.jpg?itok=2qzOAx3V",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-57-40.jpg?itok=jnbnb3iY",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-57-35.jpg?itok=pvxoKxll",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-57-31.jpg?itok=CMEi-Y8g",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-57-26.jpg?itok=touHA48a",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-57-20.jpg?itok=oh5kZ9yJ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-57-14.jpg?itok=CPjDDtM-",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-56-38.jpg?itok=LX84NRTQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-56-35.jpg?itok=UZ9aSZlD",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-56-11.jpg?itok=fgG93z7a",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-56-02.jpg?itok=guU3Dw-a",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-58.jpg?itok=bHS9u7CO",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-56.jpg?itok=8SQ2qtJz",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-51.jpg?itok=faWUcOB5",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-49.jpg?itok=iIeR3Hrq",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-47.jpg?itok=IoedKCRk",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-45.jpg?itok=UHh9wXlK",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-31.jpg?itok=AoGqPxws",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-30.jpg?itok=_DGhf-jq",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-17.jpg?itok=7o0MrxVU",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-14.jpg?itok=qMDByCV4",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-55-10.jpg?itok=Lewj4aRf",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-54-42.jpg?itok=1RNYIcGS",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-54-40.jpg?itok=hU-7IuXI",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-54-37.jpg?itok=UAEZjis3",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-54-27.jpg?itok=O_NHD6lQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-54-25.jpg?itok=_7V_f208",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-53-50.jpg?itok=YegASQsg",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-53-31.jpg?itok=2eCu-ohq",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-52-49.jpg?itok=AvWbmr-V",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-52-36.jpg?itok=rWWvyfv0",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-52-26.jpg?itok=_EMlwv9m",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-51-44.jpg?itok=mSmSK1Vq",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-51-39.jpg?itok=-c7T_OoL",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-51-35.jpg?itok=gpIkhYCr",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-51-30.jpg?itok=vE4UdTYL",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-50-51.jpg?itok=PtsMp6kU",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-50-48.jpg?itok=cImcPtUT",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-50-45.jpg?itok=QXYXgW06",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-50-42.jpg?itok=__raDy7P",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2/photo_2023-08-07_16-50-33.jpg?itok=xRXf-qBJ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-05-11.jpg?itok=d5dRwEoG",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-05-03.jpg?itok=HP61YlIL",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-58.jpg?itok=f_pJPfoI",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-53.jpg?itok=qknRq3x1",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-50.jpg?itok=M2Llgz7S",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-46.jpg?itok=aGtkfPsd",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-43.jpg?itok=GV1doc7F",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-41.jpg?itok=RzK6R5aY",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-20.jpg?itok=SYppMxzk",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-06.jpg?itok=0dPfpJse",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-04-05.jpg?itok=TwYH2seZ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-03-47.jpg?itok=ueQSi3GQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-03-08.jpg?itok=H_FkkzrZ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-03-06.jpg?itok=HbUPXLTX",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-03-05.jpg?itok=NSfQfobp",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-03-04.jpg?itok=ntlKMsqs",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-11-05_10-03-03.jpg?itok=QD9SJ8Tl",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-09-17_14-37-08_5.jpg?itok=0MzR2Heu",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-09-17_14-37-08_4.jpg?itok=dvnq-kfV",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-09-17_14-37-08_3.jpg?itok=7F4I76zi",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-09-17_14-37-08_2.jpg?itok=kNIh9WDT",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-09-17_14-37-08.jpg?itok=J_SJEEH1",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-04-12_19-54-16.jpg?itok=W34VUBQo",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-04-12_19-54-15_2.jpg?itok=164J3uPG",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-04-12_19-54-15.jpg?itok=Ri4OEurE",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-04-12_19-54-14.jpg?itok=aufHhkzb",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3/photo_2024-04-12_19-54-13.jpg?itok=EUbsQkBo",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514758_y.jpg?itok=GZnxDlRE",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514759_y.jpg?itok=dz6BQSRz",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514760_y.jpg?itok=0u9L45CB",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514761_y.jpg?itok=fpDeKfsh",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514762_y.jpg?itok=ubwHdzsQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514763_y.jpg?itok=85yj6KCw",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514764_y.jpg?itok=rNI-pttM",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514765_y.jpg?itok=5rG4eTfn",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/photo_5226850009981514766_y.jpg?itok=Thjyhg0q",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1_1.jpg?itok=UuUCJtse",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "398",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2.jpg?itok=0a4Nl4bI",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3.jpg?itok=UL9uxkNJ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/4.jpg?itok=NJYJaMg6",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "383",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/5.jpg?itok=NNeOCELt",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/6.jpg?itok=K5Z1YXfV",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/7.jpg?itok=rgM7mKRJ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "385",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/8.jpg?itok=dQy0ysML",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/9.jpg?itok=t5u2tZNb",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/11.jpg?itok=KLComeN5",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/12.jpg?itok=h0BKr5DF",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/14.jpg?itok=2XTfp8Ee",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/15.jpg?itok=OSjUZE2A",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "385",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/16.jpg?itok=JsSCscdU",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/17.jpg?itok=mX85N6CZ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/18.jpg?itok=ZLC_i1MP",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/19.jpg?itok=xYO567uW",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/20.jpg?itok=laHPJ-HR",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/22.jpg?itok=_jxhOIZz",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/23.jpg?itok=Fc4WRyND",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1-1.jpg?itok=q9AbsrBi",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2-1.jpg?itok=jRjPsym7",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3-1.jpg?itok=bjfmaqMH",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/4-1.jpg?itok=LYDtzMUW",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/5-1.jpg?itok=zwTd7E-d",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/6-1.jpg?itok=PsJs7q8U",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/7-1.jpg?itok=Trf7yTcz",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/8-1.jpg?itok=sr86p4st",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/9-1.jpg?itok=oRbto_ct",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "393",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/10.jpg?itok=FK8ssbwl",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/11-1.jpg?itok=O6Gkww6v",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/12-1.jpg?itok=5cVZ_Bx5",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "394",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/13.jpg?itok=o5xvBjJq",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1-2.jpg?itok=Bv6md4w2",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2-2.jpg?itok=L-9OXtSR",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "383",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/3-2.jpg?itok=bJEe6E7B",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "383",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/4-2.jpg?itok=plWYaOGb",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/5-2.jpg?itok=iM1gy4et",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "382",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/6-2.jpg?itok=yl4ZmHk8",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "394",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/7-2.jpg?itok=pVYsMTmR",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/8-2.jpg?itok=G2USqsjA",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/9-2.jpg?itok=ByKZ0-AQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/10-1.jpg?itok=evnPa2w8",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/11-2.jpg?itok=DYhExHo6",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/12-2.jpg?itok=kuhUGH3M",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "393",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/6-3.jpg?itok=BOtgDOZs",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/7-3.jpg?itok=GiG8i567",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "384",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/11-3.jpg?itok=tkOzVmhI",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/12-3.jpg?itok=EkMwyk8-",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "399",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/13-1.jpg?itok=oxDo5zB9",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "600",
+      "height": "398",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/14-1.jpg?itok=6M6lyNyB",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/15-1.jpg?itok=bHussSY9",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "397",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/16-1.jpg?itok=b9-oxOc_",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "392",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/17-1.jpg?itok=2qLzMljk",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "396",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/18-1.jpg?itok=6BIh7tvO",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/19-1.jpg?itok=aZ2CGcQY",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "394",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/20-1.jpg?itok=R5MQkx9d",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/21.jpg?itok=1R5DjsMy",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "395",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/22-1.jpg?itok=Oh8xrtsW",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "650",
+      "height": "394",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/1-3.jpg?itok=HJyBbh2j",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "530",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/2-3.jpg?itok=Uufs4IfM",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "536",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/6-4.jpg?itok=dE1EqhJ5",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "600",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/7-4.jpg?itok=ZXoN_hqK",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "301",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/8-3.jpg?itok=inmhRTPS",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "530",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/dsc_0038.jpg?itok=0CPnh5KQ",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "536",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/dsc_0042.jpg?itok=9eIv9f87",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "536",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/new2big_2.jpg?itok=UxxfwzBf",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "600",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/new3big_2.jpg?itok=cvq_5Rns",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "600",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/new4big_0.jpg?itok=1ouZLRcw",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "600",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://k-potolki.ru/sites/default/files/styles/photo_of_potolok/public/sdc13618.jpg?itok=GcVmeKC7",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "800",
+      "height": "575",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/all/themes/alma/logo.png",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Cash.png",
+      "alt": "Любая форма оплаты | Оплата наличными",
+      "title": "Оплата наличными",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Card.png",
+      "alt": "Любая форма оплаты | Банковский перевод",
+      "title": "Банковский перевод",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Beznal.png",
+      "alt": "Любая форма оплаты | Безналичный расчет",
+      "title": "Безналичный расчет",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Yandex-Money.png",
+      "alt": "Любая форма оплаты | Оплата по терминалу",
+      "title": "Оплата по терминалу",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "/sites/default/files/images/Qiwi.png",
+      "alt": "Любая форма оплаты | Яндекс деньги",
+      "title": "Яндекс деньги",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://mc.yandex.ru/watch/35047480",
+      "alt": "",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    },
+    {
+      "src": "https://top-fwz1.mail.ru/counter?id=2923980;js=na",
+      "alt": "Top.Mail.Ru",
+      "title": "",
+      "loading": "lazy",
+      "width": "",
+      "height": "",
+      "srcset": "",
+      "sizes": "",
+      "class": []
+    }
+  ],
+  "canonical": "https://k-potolki.ru/katalog/foto",
+  "robots": "follow, index",
+  "hreflang": [],
+  "url": "https://k-potolki.ru/katalog/foto",
+  "breadcrumbs": [
+    {
+      "position": 1,
+      "name": "",
+      "url": ""
+    }
+  ],
+  "validation": {
+    "critical": [
+      "MISSING_ALT: 191 images without alt text"
+    ],
+    "warnings": [
+      "TITLE_TOO_LONG: Title is 80 chars (recommended 30-60)",
+      "DESCRIPTION_TOO_LONG: 209 chars (recommended 120-160)"
+    ],
+    "score": 100
+  },
+  "bitrix_fields": {
+    "TITLE": "Натяжные потолки - фото кухни, зала и спальни, каталог фото в Москве | К-Потолки",
+    "DESCRIPTION": "Каталог натяжных потолков, фото для кухни, зала, спальни. Двухуровневые глянцевые с подсветкой в интерьере и для гостинной! Осуществляем установку в Москве. Звоните и мы поможем с выбором и оформлением заказа!",
+    "KEYWORDS": "",
+    "PAGE_TITLE": "Натяжные потолки - фото кухни, зала и спальни, каталог фото в Москве | К-Потолки",
+    "NAV_CHAIN": "",
+    "OG_TITLE": "Натяжные потолки - фото кухни, зала и спальни, каталог фото",
+    "OG_DESCRIPTION": "Каталог натяжных потолков, фото для кухни, зала, спальни. Двухуровневые глянцевые с подсветкой в интерьере и для гостинной!",
+    "OG_IMAGE": "https://k-potolki.ru/sites/all/themes/alma/logo.png",
+    "CANONICAL_URL": "https://k-potolki.ru/katalog/foto",
+    "ROBOTS": "follow, index",
+    "SCHEMA_ORG_JSON": "[\n  {\n    \"type\": \"json-ld\",\n    \"data\": {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"Organization\",\n      \"url\": \"https://k-potolki.ru/\",\n      \"name\": \"К-Потолки\",\n      \"image\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"logo\": \"https://k-potolki.ru/sites/all/themes/alma/logo.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"г. Москва, ул. Амурская, дом 15 корп. 1, офис 25\",\n        \"addressLocality\": \"Москва\",\n        \"addressRegion\": \"Московская область\"\n      },\n      \"telephone\": \"+7 (495) 966-38-84\",\n      \"email\": \"info@k-potolki.ru\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/BreadcrumbList\",\n    \"properties\": {\n      \"itemListElement\": \"Главная\",\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  },\n  {\n    \"type\": \"microdata\",\n    \"itemtype\": \"http://schema.org/ListItem\",\n    \"properties\": {\n      \"item\": \"Главная\",\n      \"name\": \"Главная\",\n      \"position\": \"1\"\n    }\n  }\n]"
+  }
+}

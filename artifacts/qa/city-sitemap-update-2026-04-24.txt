@@ -1,0 +1,8 @@
+date=2026-04-24
+city_rows=65
+main_urls=198
+sitemap_urls=263
+karta_save_http=200
+karta_save_ok=1
+sitemap_save_http=200
+sitemap_save_ok=1

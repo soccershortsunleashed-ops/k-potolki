@@ -1,0 +1,45 @@
+total_rows=198
+todo=163
+review=35
+
+status_counts:
+  review: 35
+  todo: 163
+priority_counts:
+  P1: 45
+  P2: 30
+  P3: 123
+top_sections:
+  o-kompanii: 76
+  katalog: 47
+  po-oformleniyu: 20
+  proizvoditeli: 13
+  gotovye-resheniya: 12
+  natyazhnye-potolki-tseny: 9
+  pvkh-potolki: 6
+  product-category: 3
+  stati: 3
+  po-materialu: 2
+  home: 1
+  kontakty: 1
+  kak-vybrat-kompaniyu-dlya-ustanovki-potolkov: 1
+  kak-zakazat-natyazhnoy-potolok: 1
+  karta-sajta: 1
+batch_counts:
+  2026-04-24-C1-B01: 10
+  2026-04-24-C1-B02: 10
+  2026-04-24-C1-B03: 10
+  2026-04-24-C1-B04: 10
+  2026-04-24-C1-B05: 10
+  2026-04-24-C1-B06: 10
+  2026-04-24-C1-B07: 10
+  2026-04-24-C1-B08: 10
+  2026-04-24-C1-B09: 10
+  2026-04-24-C1-B10: 10
+  2026-04-24-C1-B11: 10
+  2026-04-24-C1-B12: 10
+  2026-04-24-C1-B13: 10
+  2026-04-24-C1-B14: 10
+  2026-04-24-C1-B15: 10
+  2026-04-24-C1-B16: 10
+  2026-04-24-C1-B17: 3

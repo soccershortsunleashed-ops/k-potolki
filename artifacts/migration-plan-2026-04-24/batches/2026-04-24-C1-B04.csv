@@ -1,0 +1,11 @@
+old_url,new_url,target_path,section,priority,template,source_html_exists
+https://k-potolki.ru/katalog/foto,https://k-potolki.intecwork1.ru/katalog/foto,/katalog/foto/index.php,katalog,P2,tpl-portfolio-list-v1,yes
+https://k-potolki.ru/katalog/idei-natyazhnogo-potolka,https://k-potolki.intecwork1.ru/katalog/idei-natyazhnogo-potolka,/katalog/idei-natyazhnogo-potolka/index.php,katalog,P2,tpl-portfolio-list-v1,yes
+https://k-potolki.ru/katalog/nashi-raboty,https://k-potolki.intecwork1.ru/katalog/nashi-raboty,/katalog/nashi-raboty/index.php,katalog,P2,tpl-portfolio-list-v1,yes
+https://k-potolki.ru/katalog/natyazhnye-potolki-video,https://k-potolki.intecwork1.ru/katalog/natyazhnye-potolki-video,/katalog/natyazhnye-potolki-video/index.php,katalog,P2,tpl-portfolio-list-v1,yes
+https://k-potolki.ru/katalog/sliv-vody,https://k-potolki.intecwork1.ru/katalog/sliv-vody,/katalog/sliv-vody/index.php,katalog,P2,tpl-portfolio-list-v1,yes
+https://k-potolki.ru/o-kompanii,https://k-potolki.intecwork1.ru/o-kompanii,/o-kompanii/index.php,o-kompanii,P2,tpl-content-page-v1,yes
+https://k-potolki.ru/o-kompanii/faq,https://k-potolki.intecwork1.ru/o-kompanii/faq,/o-kompanii/faq/index.php,o-kompanii,P2,tpl-content-page-v1,yes
+https://k-potolki.ru/o-kompanii/otzyvy,https://k-potolki.intecwork1.ru/o-kompanii/otzyvy,/o-kompanii/otzyvy/index.php,o-kompanii,P2,tpl-content-page-v1,yes
+https://k-potolki.ru/o-kompanii/stati,https://k-potolki.intecwork1.ru/o-kompanii/stati,/o-kompanii/stati/index.php,o-kompanii,P2,tpl-content-page-v1,yes
+https://k-potolki.ru/o-kompanii/ustanovka-natyazhnyh-potolkov,https://k-potolki.intecwork1.ru/o-kompanii/ustanovka-natyazhnyh-potolkov,/o-kompanii/ustanovka-natyazhnyh-potolkov/index.php,o-kompanii,P2,tpl-content-page-v1,yes

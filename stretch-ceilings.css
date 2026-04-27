@@ -1,0 +1,179 @@
+.stretch-ceilings-block {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stretch-ceilings-title {
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.stretch-ceilings-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.stretch-ceilings-description {
+  font-size: 32px;
+  font-weight: 400;
+  width: 521px; /* From Figma */
+  line-height: 1.4;
+}
+
+.stretch-ceilings-text-details {
+  width: 470px; /* From Figma */
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.6;
+  padding-left: 20px; /* Added padding */
+  padding-right: 20px; /* Added padding */
+}
+
+.stretch-ceilings-text-details p {
+  margin-bottom: 15px;
+}
+
+.calculator-form {
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0px 4px 22.7px rgba(0, 0, 0, 0.25);
+  padding: 36px 19px;
+  width: 575px; /* From Figma */
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+.calculator-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.calculator-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.calculator-subheader {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ed1000;
+}
+
+.calculator-inputs {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.input-group label {
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.input-field {
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 9px;
+  padding: 10px;
+  min-width: 100px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.calculator-results {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  width: 100%;
+}
+
+.result-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.result-item label {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.result-item .price {
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 10px;
+  border: 2px solid transparent; /* Placeholder for Figma's border */
+}
+
+.calculator-results input[type="tel"] {
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.25);
+  width: calc(100% - 22px); /* Adjust for padding and border */
+}
+
+.submit-button,
+.catalog-button {
+  background: linear-gradient(to right, #fb1600, #d30200);
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: fit-content;
+}
+
+.catalog-button {
+    font-size: 25px;
+    padding: 16px 30px;
+}
+
+.privacy-policy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  width: 488px; /* From Figma */
+}
+
+.privacy-policy input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
